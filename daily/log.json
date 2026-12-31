@@ -65,5 +65,41 @@
    "https://fdc.nal.usda.gov/food-details/169961/nutrients",
    "https://fdc.nal.usda.gov/food-details/169141/nutrients"
   ]
+ },
+ {
+  "t": "2026-12-31T21:53:35.233Z",
+  "date": "2026-12-31",
+  "kind": "guide",
+  "path": "/guides/does-rinsing-canned-beans-remove-sodium/",
+  "title": "Does Rinsing Canned Beans Remove Sodium?",
+  "new": true,
+  "changed": true,
+  "facts": 37,
+  "what": [],
+  "sources": [
+   "https://fdc.nal.usda.gov/food-details/173800/nutrients",
+   "https://fdc.nal.usda.gov/food-details/173801/nutrients",
+   "https://fdc.nal.usda.gov/food-details/174286/nutrients",
+   "https://fdc.nal.usda.gov/food-details/173797/nutrients",
+   "https://fdc.nal.usda.gov/food-details/174285/nutrients",
+   "https://fdc.nal.usda.gov/food-details/175243/nutrients",
+   "https://fdc.nal.usda.gov/food-details/170013/nutrients",
+   "https://fdc.nal.usda.gov/food-details/170015/nutrients",
+   "https://fdc.nal.usda.gov/food-details/169214/nutrients",
+   "https://fdc.nal.usda.gov/food-details/168397/nutrients",
+   "https://fdc.nal.usda.gov/food-details/175206/nutrients",
+   "https://fdc.nal.usda.gov/food-details/175250/nutrients",
+   "https://fdc.nal.usda.gov/food-details/175201/nutrients",
+   "https://fdc.nal.usda.gov/food-details/175247/nutrients",
+   "https://fdc.nal.usda.gov/food-details/175195/nutrients",
+   "https://fdc.nal.usda.gov/food-details/175245/nutrients",
+   "https://fdc.nal.usda.gov/food-details/170104/nutrients",
+   "https://fdc.nal.usda.gov/food-details/171986/nutrients",
+   "https://fdc.nal.usda.gov/food-details/173709/nutrients",
+   "https://www.fda.gov/food/nutrition-education-resources-materials/sodium-your-diet",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec101-61.pdf",
+   "https://medlineplus.gov/ency/article/002415.htm",
+   "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease"
+  ]
  }
 ]
