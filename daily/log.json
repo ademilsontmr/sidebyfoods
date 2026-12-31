@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "t": "2026-12-31T21:27:12.575Z",
+  "date": "2026-12-31",
+  "kind": "food",
+  "path": "/foods/raspberries/",
+  "title": "Raspberries",
+  "new": true,
+  "changed": true,
+  "facts": 37,
+  "what": [
+   "Comparado com Strawberries"
+  ],
+  "sources": [
+   "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+   "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels",
+   "https://fdc.nal.usda.gov/food-details/167755/nutrients",
+   "https://fdc.nal.usda.gov/food-details/167809/nutrients",
+   "https://fdc.nal.usda.gov/food-details/167808/nutrients",
+   "https://fdc.nal.usda.gov/food-details/167757/nutrients",
+   "https://fdc.nal.usda.gov/food-details/168209/nutrients"
+  ]
+ }
+]
