@@ -41,5 +41,29 @@
    "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec135-130.pdf",
    "https://fdc.nal.usda.gov/food-details/173440/nutrients"
   ]
+ },
+ {
+  "t": "2026-12-31T21:44:50.285Z",
+  "date": "2026-12-31",
+  "kind": "food",
+  "path": "/foods/green-beans/",
+  "title": "Green beans",
+  "new": true,
+  "changed": true,
+  "facts": 38,
+  "what": [
+   "Comparado com Broccoli"
+  ],
+  "sources": [
+   "https://medlineplus.gov/ency/article/002407.htm",
+   "https://www.fda.gov/food/nutrition-education-resources-materials/sodium-your-diet",
+   "https://nchfp.uga.edu/how/can/canning-vegetables-and-vegetable-products/beans-snap-and-italian-pieces-green-and-wax/",
+   "https://fdc.nal.usda.gov/food-details/169321/nutrients",
+   "https://fdc.nal.usda.gov/food-details/169143/nutrients",
+   "https://fdc.nal.usda.gov/food-details/168505/nutrients",
+   "https://fdc.nal.usda.gov/food-details/169963/nutrients",
+   "https://fdc.nal.usda.gov/food-details/169961/nutrients",
+   "https://fdc.nal.usda.gov/food-details/169141/nutrients"
+  ]
  }
 ]

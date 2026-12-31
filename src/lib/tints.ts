@@ -8,4 +8,5 @@ export const TINTS: Record<string, string> = {
   'whole-milk': red, 'skim-milk': sun, 'plain-yogurt': lilac, 'greek-yogurt': sky, 'cheddar-cheese': blue, 'mozzarella-cheese': green, 'cottage-cheese': sand, egg: sun,
   'black-beans': sun, chickpeas: sky, lentils: red, tofu: mint, almonds: blue, walnuts: green, cashews: lilac, peanuts: sky, 'peanut-butter': mint, butter: blue, margarine: red, 'olive-oil': sand, 'coconut-oil': sky,
   'raspberries': mint,
+  'green-beans': sand,
 };

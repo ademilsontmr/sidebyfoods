@@ -1,6 +1,6 @@
 {
  "/about/": {
-  "hash": "62212d03fad9",
+  "hash": "571dd6c21fa3",
   "date": "2026-12-31"
  },
  "/advertising-disclosure/": {
@@ -40,7 +40,7 @@
   "date": "2026-12-31"
  },
  "/compare/broccoli-vs-cauliflower/": {
-  "hash": "e24b2b1883b7",
+  "hash": "517782edfd66",
   "date": "2026-12-31"
  },
  "/compare/butter-vs-margarine/": {
@@ -72,7 +72,11 @@
   "date": "2026-12-31"
  },
  "/compare/cucumber-vs-zucchini/": {
-  "hash": "3c27659315a8",
+  "hash": "abbade448e09",
+  "date": "2026-12-31"
+ },
+ "/compare/green-beans-vs-broccoli/": {
+  "hash": "ee0b2be008b8",
   "date": "2026-12-31"
  },
  "/compare/ground-beef-vs-lean-ground-beef/": {
@@ -80,7 +84,7 @@
   "date": "2026-12-31"
  },
  "/compare/": {
-  "hash": "f934cdc755df",
+  "hash": "6990f79282a6",
   "date": "2026-12-31"
  },
  "/compare/kiwi-vs-orange/": {
@@ -116,7 +120,7 @@
   "date": "2026-12-31"
  },
  "/compare/potato-vs-sweet-potato/": {
-  "hash": "0aa4dc34ca94",
+  "hash": "be4a8db14550",
   "date": "2026-12-31"
  },
  "/compare/quinoa-vs-brown-rice/": {
@@ -128,7 +132,7 @@
   "date": "2026-12-31"
  },
  "/compare/romaine-lettuce-vs-iceberg-lettuce/": {
-  "hash": "1d1a85390af7",
+  "hash": "82e7e42dcf2a",
   "date": "2026-12-31"
  },
  "/compare/salmon-vs-chicken-breast/": {
@@ -144,7 +148,7 @@
   "date": "2026-12-31"
  },
  "/compare/spinach-vs-kale/": {
-  "hash": "1803a0c5901b",
+  "hash": "d2669eca80e2",
   "date": "2026-12-31"
  },
  "/compare/strawberries-vs-blueberries/": {
@@ -212,7 +216,7 @@
   "date": "2026-12-31"
  },
  "/foods/broccoli/": {
-  "hash": "d35231757620",
+  "hash": "11f47344818a",
   "date": "2026-12-31"
  },
  "/foods/brown-rice/": {
@@ -224,7 +228,7 @@
   "date": "2026-12-31"
  },
  "/foods/carrot/": {
-  "hash": "f954359edbe2",
+  "hash": "c0d5f346c64d",
   "date": "2026-12-31"
  },
  "/foods/cashews/": {
@@ -232,7 +236,7 @@
   "date": "2026-12-31"
  },
  "/foods/cauliflower/": {
-  "hash": "a47244fcaa41",
+  "hash": "de3a6a5ddaeb",
   "date": "2026-12-31"
  },
  "/foods/cheddar-cheese/": {
@@ -268,7 +272,7 @@
   "date": "2026-12-31"
  },
  "/foods/cucumber/": {
-  "hash": "33f25840379b",
+  "hash": "c33584d7b629",
   "date": "2026-12-31"
  },
  "/foods/egg/": {
@@ -287,20 +291,24 @@
   "hash": "9b58d1be7f1a",
   "date": "2026-12-31"
  },
+ "/foods/green-beans/": {
+  "hash": "9f477f0d8778",
+  "date": "2026-12-31"
+ },
  "/foods/ground-beef/": {
   "hash": "a9b5006b72af",
   "date": "2026-12-31"
  },
  "/foods/iceberg-lettuce/": {
-  "hash": "597d0d17918d",
+  "hash": "8100f9fed468",
   "date": "2026-12-31"
  },
  "/foods/": {
-  "hash": "1c4f1a8c554c",
+  "hash": "a4b801fa4248",
   "date": "2026-12-31"
  },
  "/foods/kale/": {
-  "hash": "2c5107f6e7b5",
+  "hash": "e419d84cf88a",
   "date": "2026-12-31"
  },
  "/foods/kiwi/": {
@@ -336,7 +344,7 @@
   "date": "2026-12-31"
  },
  "/foods/onion/": {
-  "hash": "e9a15ba71be8",
+  "hash": "07179fb88de5",
   "date": "2026-12-31"
  },
  "/foods/orange/": {
@@ -372,7 +380,7 @@
   "date": "2026-12-31"
  },
  "/foods/potato/": {
-  "hash": "3f4568b7f65e",
+  "hash": "ed09bb85a214",
   "date": "2026-12-31"
  },
  "/foods/quinoa/": {
@@ -384,11 +392,11 @@
   "date": "2026-12-31"
  },
  "/foods/red-bell-pepper/": {
-  "hash": "58466edee36e",
+  "hash": "efa60e67a126",
   "date": "2026-12-31"
  },
  "/foods/romaine-lettuce/": {
-  "hash": "1b7d2dda4939",
+  "hash": "ccba7784f3d4",
   "date": "2026-12-31"
  },
  "/foods/salmon/": {
@@ -404,7 +412,7 @@
   "date": "2026-12-31"
  },
  "/foods/spinach/": {
-  "hash": "4c1568c40ad2",
+  "hash": "f93bfdeb0118",
   "date": "2026-12-31"
  },
  "/foods/strawberries/": {
@@ -412,7 +420,7 @@
   "date": "2026-12-31"
  },
  "/foods/sweet-potato/": {
-  "hash": "f36b1cd41472",
+  "hash": "3df09847c31c",
   "date": "2026-12-31"
  },
  "/foods/tilapia/": {
@@ -424,7 +432,7 @@
   "date": "2026-12-31"
  },
  "/foods/tomato/": {
-  "hash": "4462d55b4410",
+  "hash": "fffb746decd0",
   "date": "2026-12-31"
  },
  "/foods/tuna/": {
@@ -464,7 +472,7 @@
   "date": "2026-12-31"
  },
  "/foods/zucchini/": {
-  "hash": "7b4caa91b8df",
+  "hash": "ddf69358cb2f",
   "date": "2026-12-31"
  },
  "/fruits/": {
@@ -504,7 +512,7 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "8fce2cbc1293",
+  "hash": "debad2c1d94e",
   "date": "2026-12-31"
  },
  "/meat-and-fish/": {
@@ -532,7 +540,7 @@
   "date": "2026-12-31"
  },
  "/vegetables/": {
-  "hash": "7c2c142423f7",
+  "hash": "37c615d92197",
   "date": "2026-12-31"
  }
 }
