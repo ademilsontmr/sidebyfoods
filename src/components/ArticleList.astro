@@ -6,8 +6,8 @@ import { KINDS, list, pagePath, pages, path, PER_PAGE, type Kind } from '../lib/
 import { listSchema } from '../lib/schema.ts';
 const { kind, n = 1 } = Astro.props as { kind: Kind; n?: number };
 const text = {
-  news: { title: 'Food News: Launches, Prices and Updates', about: 'New food launches, price changes and software updates, checked against the manufacturer or the original report.', h1: 'Food news', lead: 'Launches, price changes and updates that matter if you are buying a food in the US.' },
-  guides: { title: 'Food Guides: Storage, Batteries, Cameras, Costs', about: 'Plain guides to buying a food: how much storage you need, what the camera numbers mean, eSIM, batteries and real costs.', h1: 'Food guides', lead: 'How to pick a food that fits you and what its numbers mean.' },
+  news: { title: 'Food News: Labels, Recalls and Nutrition Data', about: 'News about food labels, recalls and nutrition data in the US, checked against the FDA, the USDA or the original report.', h1: 'Food news', lead: 'What changed in food labels, recalls and nutrition data in the US.' },
+  guides: { title: 'Food Guides: Labels, Protein, Fiber and Portions', about: 'Plain guides to nutrition numbers: how to read a label, what the Daily Value means, and which foods have more protein, fiber or potassium.', h1: 'Food guides', lead: 'What nutrition numbers mean, and how to use them with real foods.' },
 }[kind];
 const all = await list(kind), last = pages(all.length), shown = all.slice((n - 1) * PER_PAGE, n * PER_PAGE);
 const near = [...new Set([1, n - 1, n, n + 1, last])].filter((x) => x >= 1 && x <= last).sort((a, b) => a - b);

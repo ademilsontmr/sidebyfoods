@@ -12,7 +12,7 @@ const rank = (l: Food[], k: string) => l.filter((c) => c.n[k] != null).sort((a, 
 const lists: [string, Food[], string][] = [['Most protein', rank(foods, 'protein'), 'protein'], ['Most fiber', rank(foods, 'fiber'), 'fiber'], ['Most vitamin C', rank(foods, 'vitC'), 'vitC']];
 // The foods that take turns on the type cards.
 const faces = TYPES.map((t) => foods.filter((c) => c.group === t.group).slice(0, 10).map((c) => ({ id: c.id, make: c.id, html: photoHtml(c) })));
-const news = await list('news'), guides = await list('guides'), reads = [news[0], guides[0], news[1]].filter((a) => !!a);
+const news = await list('news'), guides = await list('guides'), reads = news.length ? [news[0], guides[0], news[1]].filter((a) => !!a) : guides.slice(0, 3);
 const show = pairs.slice(0, 9);
 // The links under the picker stay on one line: the first five with short names.
 const quick = pairs.filter((p) => `${name(byId(p.a))} vs ${name(byId(p.b))}`.length < 27).slice(0, 5);
@@ -34,5 +34,5 @@ const quick = pairs.filter((p) => `${name(byId(p.a))} vs ${name(byId(p.b))}`.len
 </script></div></section>
   {show.length > 0 && <section class="sec tint"><div class="wrap"><div class="sec-h"><h2>Popular comparisons</h2><a href="/compare/#ready">See all</a></div><div class="grid rail">{show.map((p) => <PairCard p={p} />)}</div></div></section>}
   <section class="sec"><div class="wrap"><div class="sec-h"><h2>The numbers at a glance</h2></div><div class="tops">{lists.map(([h, l, k]) => <div class="card"><h3>{h}</h3><ol>{l.map((c) => <li><a href={`/foods/${c.id}/`}><Photo food={c} />{name(c)}<b>{text(rowOf(k), c)}</b></a></li>)}</ol></div>)}</div><p class="credit">In 100 g, among the {foods.length} foods on this site. Numbers: USDA FoodData Central.</p></div></section>
-  {reads.length > 0 && <section class="sec tint"><div class="wrap"><div class="sec-h"><h2>News and guides</h2><span class="all wide">{news.length > 0 && <a href="/news/">All news</a>}{guides.length > 0 && <a href="/guides/">All guides</a>}</span></div><div class="grid rail">{reads.map((a) => <ArticleCard a={a} />)}</div></div></section>}
+  {reads.length > 0 && <section class="sec tint"><div class="wrap"><div class="sec-h"><h2>{news.length ? 'News and guides' : 'Guides'}</h2><span class="all wide">{news.length > 0 && <a href="/news/">All news</a>}{guides.length > 0 && <a href="/guides/">All guides</a>}</span></div><div class="grid rail">{reads.map((a) => <ArticleCard a={a} />)}</div></div></section>}
 </Base>
