@@ -20,7 +20,7 @@ const two = [byId(pairs[0].a), byId(pairs[0].b)], both = pairs.find((p) => two.e
   <div id="send"><Share title="Compare foods side by side" /></div>
   <div class="cmpbox" id="result"><div class="tools">{SERVINGS && <Fragment set:html={perHtml} />}<label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Highest number</span></div><div class="names" aria-hidden="true" set:html={namesHtml(two)} /><div class="scroll" tabindex="0" role="region" aria-label="Nutrition table" set:html={tableHtml(two)} /></div>
   <script is:inline>
-  // With foods in the address, the places take their final size before the page is drawn. On a phone the table comes right after them, and the filters go below it.
+  // With foods in the address, the places take their final size before the page is drawn. The table comes right after them, and the filters go below it.
   {
     const q = new URLSearchParams(location.search), get = (i) => document.getElementById(i), slots = [...document.querySelectorAll('.slot')], ok = new Set([...slots[0].querySelectorAll('option')].map((o) => o.value).filter(Boolean));
     const ids = [...new Set((q.get('foods')?.split(',') ?? [q.get('a'), q.get('b')]).filter((x) => ok.has(x)))].slice(0, 4);
@@ -29,7 +29,7 @@ const two = [byId(pairs[0].a), byId(pairs[0].b)], both = pairs.find((p) => two.e
       slots.forEach((s, i) => s.classList.toggle('empty', i >= ids.length));
       const written = JSON.parse(get('tool').dataset.pairs);
       get('full').hidden = ids.length > 2 || (ids.length === 2 && !written.includes(ids.join('-vs-')) && !written.includes(`${ids[1]}-vs-${ids[0]}`));
-      if (ids.length > 1 && matchMedia('(max-width:47.99rem)').matches) get('result').after(get('finder'));
+      if (ids.length > 1) get('result').after(get('finder'));
     }
   }
   </script>

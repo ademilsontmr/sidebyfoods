@@ -1,7 +1,7 @@
 // Turns the long lists of foods into a button that opens a window with a search, the types of food, the closest ones and good places to start.
 // The select stays in the page, hidden, with its value and its change event, so the forms work as before. If the foods cannot be downloaded, it comes back.
 import { esc, low, name, photoHtml, type Food } from './specs.ts';
-import { match } from './words.ts';
+import { almost, match } from './words.ts';
 type Item = Pick<Food, 'id' | 'name' | 'state' | 'group' | 'photo'> & { kcal: number; words: string; near: string[] };
 interface Data { groups: string[]; popular: string[]; foods: Item[]; }
 const icon = (d: string) => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
@@ -22,9 +22,9 @@ function draw() {
   box!.querySelectorAll<HTMLButtonElement>('.pick-makes button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.make === make)));
   const out = q('.pick-list'), say = q('[role=status]');
   if (text || make) {
-    const l = list.foods.filter((c) => !make || c.group === make).map((c) => [match(c.words, text), c] as const).filter(([n]) => n >= 0).sort((a, b) => a[0] - b[0]).map(([, c]) => c);
-    out.innerHTML = l.length ? part(make && !text ? make : `${l.length} ${l.length === 1 ? 'food' : 'foods'} found`, l) : `<p>No food matches${make ? ` in ${esc(make)}` : ''}. Try a shorter name, such as rice or milk.</p>`;
-    say.textContent = l.length ? `${l.length} ${l.length === 1 ? 'food' : 'foods'}` : 'No food matches';
+    const of = list.foods.filter((c) => !make || c.group === make), exact = of.map((c) => [match(c.words, text), c] as const).filter(([n]) => n >= 0).sort((a, b) => a[0] - b[0]).map(([, c]) => c), l = exact.length ? exact : of.filter((c) => almost(c.words, text));
+    out.innerHTML = l.length ? part(make && !text ? make : !exact.length ? 'Did you mean' : `${l.length} ${l.length === 1 ? 'food' : 'foods'} found`, l) : `<p>No food matches${make ? ` in ${esc(make)}` : ''}. Try a shorter name, such as rice or milk.</p>`;
+    say.textContent = l.length ? `${exact.length ? '' : 'No exact match. '}${l.length} ${exact.length ? '' : 'similar '}${l.length === 1 ? 'food' : 'foods'}` : 'No food matches';
   } else {
     const others = beside(now!.sel), first = others.map(by).filter(Boolean), near = [...new Set(first.flatMap((c) => c.near))].filter((id) => !others.includes(id)).slice(0, 6);
     out.innerHTML = part(first.length === 1 ? `Close to ${low(first[0])}` : 'Close to these', near.map(by)) + part('Good places to start', list.popular.filter((id) => !near.includes(id) && !others.includes(id)).slice(0, 8).map(by));

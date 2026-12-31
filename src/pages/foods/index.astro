@@ -15,12 +15,12 @@ const anchor = (g: string) => g.toLowerCase().replace(/\W+/g, '-');
   {GROUPS.map((g) => <section class="block" id={anchor(g)}><h2>{g}</h2><FoodGrid foods={foods.filter((c) => c.group === g)} /></section>)}</div>
 </Base>
 <script>
-import { match } from '../../lib/words.ts';
+import { almost, match } from '../../lib/words.ts';
 const box = document.querySelector<HTMLInputElement>('#find')!, words = JSON.parse(box.dataset.words!) as Record<string, string>, none = document.getElementById('none')!, jump = document.querySelector<HTMLElement>('.jump')!;
 const run = () => {
-  const q = box.value.trim(); let n = 0;
-  document.querySelectorAll<HTMLElement>('.foods').forEach((g) => { let any = 0; g.querySelectorAll<HTMLElement>('.foodcard').forEach((c) => { const ok = match(words[c.dataset.id!], q) >= 0; c.hidden = !ok; any += +ok; }); g.toggleAttribute('data-all', q.length > 0); g.dispatchEvent(new Event('relist')); g.parentElement!.hidden = !any; n += any; });
-  jump.hidden = q.length > 0; none.textContent = !q.length ? '' : n ? `${n} ${n === 1 ? 'food' : 'foods'} found` : 'No food matches. Try a brand or a shorter name.';
+  const q = box.value.trim(), exact = Object.values(words).some((w) => match(w, q) >= 0); let n = 0;
+  document.querySelectorAll<HTMLElement>('.foods').forEach((g) => { let any = 0; g.querySelectorAll<HTMLElement>('.foodcard').forEach((c) => { const w = words[c.dataset.id!], ok = exact ? match(w, q) >= 0 : almost(w, q); c.hidden = !ok; any += +ok; }); g.toggleAttribute('data-all', q.length > 0); g.dispatchEvent(new Event('relist')); g.parentElement!.hidden = !any; n += any; });
+  jump.hidden = q.length > 0; none.textContent = !q.length ? '' : n ? (exact ? `${n} ${n === 1 ? 'food' : 'foods'} found` : `No exact match. Did you mean ${n === 1 ? 'this one' : 'one of these'}?`) : 'No food matches. Try a shorter name, such as rice or milk.';
 };
 box.addEventListener('input', run); addEventListener('pageshow', run);
 </script>

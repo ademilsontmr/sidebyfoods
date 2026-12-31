@@ -272,3 +272,6 @@ main:has(>.sec.tint:last-child)+footer{margin-top:0;border-top:0}@media(min-widt
 /* The portions of a food: names in a column that stays put, and numbers that never break. */
 #portions table{table-layout:auto;min-width:34rem}#portions th,#portions td{white-space:nowrap}
 @media(max-width:47.99rem){#portions th:first-child{position:sticky;left:0;z-index:1;white-space:normal;min-width:8rem}}
+/* On a laptop the picker of the home page fits whole: the drawings get lower, and the button stays in sight. */
+@media(min-width:48rem) and (max-height:54rem){.hero{padding-top:1.4rem}.duel{padding-block:1.1rem 1.2rem}.duel .face .ph{aspect-ratio:2/1}.duel .face .ph img{object-fit:contain}.duel .vs{top:23%}}
+@media(min-width:48rem) and (max-height:44rem){.hero{padding-top:.9rem}.hero .lead{margin:.3rem auto .8rem}.duel .face .ph{aspect-ratio:3/1}}

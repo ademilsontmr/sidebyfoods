@@ -22,3 +22,17 @@ function rank(words: string, t: string): number {
   const part = rest.join(' ');
   return (one.length > 2 && rest.some((_, i) => rest.slice(i).join('').startsWith(one))) || t.split(/\s+/).every((w) => (w.length > 2 ? part.includes(w) : all.includes(` ${w}`))) ? 3 : -1;
 }
+/** For when nothing matches: "strawbery" and "chiken" are one letter away from a food. Only from five letters on, or "beet" would find the beef. */
+export function almost(words: string, q: string): boolean {
+  const stem = (w: string) => w.replace(/ies$|y$/, 'ie').replace(/s$/, ''), list = words.split(' ').map(stem), typed = plain(q).split(/\s+/).map(stem);
+  return typed.some((w) => w.length > 4) && typed.every((w) => list.some((x) => x === w || (w.length > 4 && x[0] === w[0] && [-1, 0, 1].some((d) => steps(w, x.slice(0, w.length + d)) < (w.length > 8 ? 3 : 2)))));
+}
+/** How many letters to change, add, take out or swap to turn one word into the other. */
+function steps(a: string, b: string): number {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]); d[0] = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + +(a[i - 1] !== b[j - 1]));
+    if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+  }
+  return d[a.length][b.length];
+}
