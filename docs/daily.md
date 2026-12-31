@@ -4,7 +4,7 @@ Five publications a day, one per hour in New York time: a new food at 6, a new f
 
 - `data/sr-legacy.json` is the whole USDA database (SR Legacy, 7,793 foods, public domain, final since April 2018). Every number of a food page is copied from it by the robot. Nobody types them.
 - `data/queue.json` is the queue of foods, with the USDA record, the names and the portions already chosen. When it is about to end, add more there: `npm test` checks each one.
-- `/status.json`, which the build writes, tells a control panel what was done.
+- Control panel: `monitor/`, a Worker at sidebyfoods-monitor.siteinstabz.workers.dev. It reads `/status.json`, which the build writes. Publish it with `npx wrangler deploy` inside `monitor/`. Its days are those of New York. The hours are also in `scripts/daily.mjs`, `monitor/src/core.js` and in `src/schedule.js` of the general panel (painel-geral).
 - To stop: pause the task at claude.ai/code/routines. To undo a publication: `git revert` its commit.
 - IndexNow gets every new and changed page by itself.
 
