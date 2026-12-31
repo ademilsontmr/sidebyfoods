@@ -1,0 +1,49 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Share from '../../components/Share.astro';
+import PickFood from '../../components/PickFood.astro';
+import Photo from '../../components/Photo.astro';
+import Reads from '../../components/Reads.astro';
+import PairCard from '../../components/PairCard.astro';
+import Table from '../../components/Table.astro';
+import { foods, byId, GROUPS, pairs, slug, typeOf, unbroken } from '../../lib/data.ts';
+import { amount, apart, daily, grams, has, low, name, nutrient, rowOf, ROWS, show, text, type Food } from '../../lib/specs.ts';
+import { foodSchema } from '../../lib/schema.ts';
+export const getStaticPaths = () => foods.map((c) => ({ params: { id: c.id }, props: { c } }));
+const { c } = Astro.props as { c: Food };
+const entry = await getEntry('about', c.id), About = entry && (await render(entry)).Content;
+const t = typeOf(c), close = (x: Food, y: Food) => apart(x, c) - apart(y, c), kc = rowOf('kcal');
+const mine = pairs.filter((p) => p.a === c.id || p.b === c.id);
+const others = foods.filter((x) => x.group === c.group && x !== c && !mine.some((p) => p.a === x.id || p.b === x.id)).sort(close).slice(0, 6);
+const near = [...mine.map((p) => byId(p.a === c.id ? p.b : p.a)), ...others];
+const page = (r: Food) => { const p = pairs.find((x) => [x.a, x.b].includes(c.id) && [x.a, x.b].includes(r.id)); return p && `/compare/${slug(p)}/`; };
+const line = `${name(c)} ${has(c)} ${text(kc, c)} calories in 100 g. ${c.serving.label[0].toUpperCase()}${c.serving.label.slice(1)} (${grams(c.serving.g)}) has ${text(kc, c, 'serving')}, with ${text(rowOf('protein'), c, 'serving')} of protein, ${text(rowOf('carbs'), c, 'serving') ?? '0 g'} of carbohydrate and ${text(rowOf('fat'), c, 'serving')} of fat.`;
+const about = [`${name(c)}: ${text(kc, c)} calories, ${text(rowOf('protein'), c)} of protein and ${text(rowOf('carbs'), c)} of carbs in 100 g. See vitamins, minerals and common portions, from USDA data.`, `${name(c)}: ${text(kc, c)} calories and ${text(rowOf('protein'), c)} of protein in 100 g. See vitamins, minerals and portions, from USDA data.`].find((x) => x.length <= 158)!;
+const title = [`${name(c)} Nutrition Facts: Calories, Protein and Vitamins`, `${name(c)} Nutrition Facts: Calories and Vitamins`, `${name(c)}: Nutrition Facts`].find((x) => x.length <= 60)!;
+const tiles = ['kcal', 'protein', 'carbs', 'fat'].map(rowOf);
+// What one serving adds to the Daily Values, the largest shares first.
+const top = ROWS.filter((r) => r.dv && amount(c, r.key, 'serving') != null).map((r) => ({ r, pct: daily(r, amount(c, r.key, 'serving')!)! })).sort((a, b) => b.pct - a.pct).filter((x) => x.pct >= 5).slice(0, 8);
+// Its place among the foods of its kind.
+const kind = foods.filter((x) => x.group === c.group), all = ['kcal', 'protein', 'fiber', 'sugar', 'fat', 'potassium', 'vitC', 'calcium', 'iron', 'sodium'];
+const places = all.flatMap((k) => { const l = kind.filter((x) => x.n[k] != null), v = c.n[k]; if (v == null || l.length < 4) return []; const more = l.filter((x) => x.n[k]! > v).length, less = l.filter((x) => x.n[k]! < v).length; if (!more && !less) return []; if (more && less && Math.max(...l.map((x) => x.n[k]!)) < 0.5) return []; return [{ r: rowOf(k), at: more + 1, of: l.length, first: l.reduce((m, x) => (x.n[k]! > m.n[k]! ? x : m)), last: l.reduce((m, x) => (x.n[k]! < m.n[k]! ? x : m)) }]; });
+---
+<Base title={title} description={about} image={c.photo} share={c.id} schema={[foodSchema(c, line)]} page={{ mainEntity: { '@id': `https://sidebyfoods.com/foods/${c.id}/#food` } }} crumbs={[[t.name, t.path], [name(c), `/foods/${c.id}/`]]}>
+  <div class="wrap">
+  <div class="food-top"><figure><Photo food={c} eager /></figure>
+  <div><h1 set:html={unbroken(name(c))} /><p class="lead">{line}</p><Share title={`${name(c)} nutrition facts`} /><p class="cap">{c.serving.label[0].toUpperCase() + c.serving.label.slice(1)}, {grams(c.serving.g)}</p><dl class="tiles">{tiles.map((r) => <div><dt>{r.short ?? r.label}</dt><dd>{text(r, c, 'serving') ?? 'Not listed'}</dd></div>)}</dl><form class="against" action="/compare/" method="get"><input type="hidden" name="a" value={c.id}><label for="rival">Compare {low(c)} with</label><select id="rival" name="b" data-pick={`Compare ${low(c)} with`} data-keep={c.id}><optgroup label="Closest foods">{near.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>{GROUPS.map((g) => { const l = foods.filter((x) => x.group === g && x !== c && !near.includes(x)); return l.length > 0 && <optgroup label={g}>{l.map((r) => <option value={r.id}>{name(r)}</option>)}</optgroup>; })}</select><button class="btn">Compare</button></form><PickFood /></div></div>
+  <section class="block" id="facts"><h2>{name(c)} nutrition facts</h2><Table foods={[c]} /><p class="credit">DV is the Daily Value, the FDA's reference amount for one day on a 2,000-calorie diet. "Not listed" means the USDA record has no number. <a href="/methodology/">Where the data comes from</a></p></section>
+  {c.portions.length > 0 && <section class="block" id="portions"><h2>Common portions of {low(c)}</h2><div class="scroll rules" tabindex="0" role="region" aria-label="Portions"><table><thead><tr><th scope="col">Portion</th><th scope="col">Weight</th><th scope="col">Calories</th><th scope="col">Protein</th><th scope="col">Carbs</th><th scope="col">Fat</th></tr></thead><tbody>{[c.serving, ...c.portions].map((s) => <tr><th scope="row">{s.label[0].toUpperCase() + s.label.slice(1)}</th><td>{grams(s.g)}</td>{['kcal', 'protein', 'carbs', 'fat'].map((k) => <td>{text(rowOf(k), { ...c, serving: s }, 'serving') ?? 'Not listed'}</td>)}</tr>)}</tbody></table></div></section>}
+  {top.length > 0 && <section class="block"><h2>What a serving adds to the day</h2><p class="sub">Share of the Daily Value in {c.serving.label} ({grams(c.serving.g)}).</p><div class="bars dv">{top.map((x) => <div class="bar w"><span>{x.r.label}</span><span><i style={`width:${Math.min(100, x.pct)}%`}></i></span><b>{x.pct}%</b></div>)}</div></section>}
+  {places.length > 0 && <section class="block"><h2>Its place in the group</h2><p class="sub">{t.name}: {kind.length} foods, from the highest amount to the lowest.</p><div class="scroll rules" tabindex="0" role="region" aria-label="Place in its group"><table><thead><tr><th scope="col">In 100 g</th><th scope="col">{name(c)}</th><th scope="col">Place</th><th scope="col">Most</th><th scope="col">Least</th></tr></thead><tbody>{places.map((p) => <tr><th scope="row">{p.r.label}</th><td>{text(p.r, c)}</td><td>{p.at} of {p.of}</td>{[p.first, p.last].map((x) => {((n) => <td>{n > 1 ? `${n} foods` : x === c ? name(x) : <a href={`/foods/${x.id}/`}>{name(x)}</a>}, {text(p.r, x)}</td>)(kind.filter((y) => text(p.r, y) === text(p.r, x)).length)})}</tr>)}</tbody></table></div><p class="credit">Place 1 has the highest amount. It is not a grade.</p></section>}
+  {entry && About && <section class="block about" id="about"><h2>{entry.data.title}</h2><About /></section>}
+  {mine.length > 0 && <section class="block"><h2>{name(c)} side by side</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
+  {others.length > 0 && <section class="block"><h2>Compare {low(c)} with</h2><div class="grid rail">{others.map((r) => <PairCard two={[c, r]} />)}</div></section>}
+  <section class="block"><h2>Sources</h2><ul class="src"><li>Nutrients and portions: <a href={`https://fdc.nal.usda.gov/food-details/${c.fdc}/nutrients`} rel="noopener">USDA FoodData Central, record {c.fdc}</a>, "{c.usda}"</li><li>Daily Values: <a href="https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels" rel="noopener">FDA</a></li></ul></section>
+  </div>
+  <Reads foods={[c]} />
+</Base>
+<script>
+// Pairs with a written comparison open that page. The rest open the tool with both foods chosen.
+document.querySelector('.against')?.addEventListener('submit', (e) => { const p = (e.target as HTMLFormElement).querySelector('select')!.selectedOptions[0].dataset.page; if (p) { e.preventDefault(); location.href = p; } });
+</script>

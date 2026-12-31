@@ -1,0 +1,22 @@
+---
+import FoodCard from './FoodCard.astro';
+import type { Food } from '../lib/specs.ts';
+const { foods } = Astro.props as { foods: Food[] };
+---
+<div class="foods byeight">{foods.map((c) => <FoodCard c={c} />)}</div>
+<script>
+// Eight foods at a time, and eight more on each click. A search shows every match.
+const STEP = 8;
+document.querySelectorAll<HTMLElement>('.byeight').forEach((g) => {
+  let shown = STEP; const list = () => [...g.querySelectorAll<HTMLElement>('.foodcard')];
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'more'; g.after(b);
+  const draw = () => {
+    const all = g.hasAttribute('data-all'), cards = list(), left = all ? 0 : cards.length - shown;
+    cards.forEach((c, i) => c.classList.toggle('off', !all && i >= shown));
+    b.hidden = left <= 0; b.textContent = `Show ${Math.min(STEP, left)} more`;
+    const h = g.parentElement!.querySelector('h2')?.textContent; if (h) b.setAttribute('aria-label', `${b.textContent} ${h.toLowerCase()}`);
+  };
+  b.onclick = () => { const next = list()[shown]; shown += STEP; draw(); next?.querySelector('a')?.focus({ preventScroll: true }); };
+  g.addEventListener('relist', draw); draw(); g.classList.add('live');
+});
+</script>

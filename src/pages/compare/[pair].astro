@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import Share from '../../components/Share.astro';
+import Photo from '../../components/Photo.astro';
+import Reads from '../../components/Reads.astro';
+import PairCard from '../../components/PairCard.astro';
+import Table from '../../components/Table.astro';
+import Swap from '../../components/Swap.astro';
+import { byId, pairs, slug, title, unbroken } from '../../lib/data.ts';
+import { foodRef } from '../../lib/schema.ts';
+import { faq } from '../../lib/faq.ts';
+import { amount, daily, grams, highest, low, more, name, nutrient, rowOf, show, text, versus } from '../../lib/specs.ts';
+export const getStaticPaths = () => pairs.map((p) => ({ params: { pair: slug(p) }, props: { p } }));
+const { p } = Astro.props;
+const a = byId(p.a), b = byId(p.b), two = [a, b], t = title(p), kc = rowOf('kcal');
+const rest = pairs.filter((x) => x !== p), shares = (x: typeof p) => [x.a, x.b].some((i) => i === p.a || i === p.b);
+const others = [...rest.filter(shares), ...rest.filter((x) => !shares(x) && byId(x.a).group === a.group), ...rest.filter((x) => !shares(x) && byId(x.a).group !== a.group)].slice(0, 6);
+const bars = ['kcal', 'protein', 'carbs', 'fiber', 'sugar', 'fat', 'sat', 'sodium', 'potassium'].map(rowOf).filter((r) => two.every((c) => c.n[r.key] != null) && two.some((c) => (r.dv ? daily(r, c.n[r.key]!)! >= 1 : c.n[r.key]! >= 1))).map((r) => { const v = two.map((c) => c.n[r.key]!), w = highest(r, two); return { label: r.label, items: two.map((c, i) => ({ n: name(c), t: text(r, c)!, w: w.includes(i), pct: (v[i] / Math.max(...v)) * 100 })) }; });
+const sets = [more(a, b).slice(0, 5), more(b, a).slice(0, 5)];
+const summary = versus(a, b);
+const head = [`${t}: Calories, Protein and Nutrition`, `${t}: Calories and Nutrition`, `${t}: Nutrition`, t].find((x) => x.length <= 60)!;
+const asks = faq(a, b);
+const faqSchema = { '@type': 'FAQPage', '@id': `https://sidebyfoods.com/compare/${slug(p)}/#faq`, mainEntity: asks.map(([q, x]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: x } })) };
+---
+<Base title={head} description={summary} image={a.photo} share={slug(p)} schema={[faqSchema]} page={{ about: two.map(foodRef) }} crumbs={[['Compare', '/compare/'], [t, `/compare/${slug(p)}/`]]}>
+  <div class="wrap">
+  <h1 style="margin-top:1rem" set:html={unbroken(t)} /><p class="lead">{summary}</p>
+  <Share title={t} />
+  <div class="board"><div class="versus">{two.map((c) => <div class="card"><Photo food={c} eager /><h2><a href={`/foods/${c.id}/`}>{name(c)}</a></h2><small>{c.state}</small><p class="price">{text(kc, c)} calories</p><small>in 100 g</small><small>{c.serving.label}, {grams(c.serving.g)}: {text(kc, c, 'serving')} calories</small><Swap food={c} keep={[c === a ? b : a]} first={a.id} label={`Change ${low(c)} for another food`} /></div>)}<span class="vs" aria-hidden="true">VS</span></div><div class="third"><span aria-hidden="true">+</span><Swap keep={two} label="Add a third food to this comparison" /></div></div>
+  <nav class="chips" aria-label="On this page"><a class="chip" href="#differences">Differences</a><a class="chip" href="#numbers">Key numbers</a><a class="chip" href="#facts">All nutrients</a><a class="chip" href="#faq">Questions</a></nav>
+  <section class="block" id="differences"><h2>What sets them apart</h2><p class="sub">The largest differences in 100 g, measured against the Daily Values.</p><div class="picks plus">{two.map((c, i) => <div class="card"><h3>More in {low(c)}</h3>{sets[i].length ? <ul>{sets[i].map((m) => <li>{m.r.label}: {show(m.r, m.a)}, against {show(m.r, m.b)}</li>)}</ul> : <p>No nutrient with a gap large enough to list.</p>}</div>)}</div></section>
+  <section class="block" id="numbers"><h2>Key numbers in 100 g</h2><div class="bars">{bars.map((r) => <div><h3>{r.label}</h3>{r.items.map((i) => <div class={`bar${i.w ? ' w' : ''}`}><span>{i.n}</span><span><i style={`width:${i.pct}%`}></i></span><b>{i.t}</b></div>)}</div>)}</div></section>
+  <div class="tales">{p.text.map(([h, x]) => <section class="block"><h2>{h}</h2>{x.split('\n\n').map((y) => <p>{y}</p>)}</section>)}</div>
+  <section class="block" id="facts"><h2>All nutrients</h2><Table foods={two} /><p style="margin-top:1.25rem"><a class="btn blue" href={`/compare/?foods=${a.id},${b.id}`} rel="nofollow">Add another food</a></p></section>
+  <section class="block" id="faq"><h2>{t}: common questions</h2><div class="faq">{asks.map(([q, x], i) => <details open={i === 0}><summary>{q}</summary><p>{x}</p></details>)}</div></section>
+  <section class="block"><h2>More comparisons</h2><div class="grid rail">{others.map((x) => <PairCard p={x} />)}</div></section>
+  <p class="credit">Numbers: <a href={`https://fdc.nal.usda.gov/food-details/${a.fdc}/nutrients`} rel="noopener">{name(a)}</a> and <a href={`https://fdc.nal.usda.gov/food-details/${b.fdc}/nutrients`} rel="noopener">{name(b)}</a> in USDA FoodData Central. <a href="/methodology/">Where the data comes from</a></p>
+  </div>
+  <Reads foods={two} />
+</Base>
+<script>
+// Marks the part of the page being read.
+const links = [...document.querySelectorAll<HTMLAnchorElement>('.chips a')], parts = links.map((a) => document.querySelector<HTMLElement>(a.hash)!);
+const mark = () => { const at = parts.findLastIndex((x) => x.getBoundingClientRect().top < 180); links.forEach((a, i) => { if (i === at) { if (!a.hasAttribute('aria-current')) { a.setAttribute('aria-current', 'true'); const n = a.parentElement!; n.scrollTo({ left: a.offsetLeft - 16 }); } } else a.removeAttribute('aria-current'); }); };
+addEventListener('scroll', mark, { passive: true }); mark();
+</script>

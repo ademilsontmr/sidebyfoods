@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import Share from '../components/Share.astro';
+import SiteNav from '../components/SiteNav.astro';
+---
+<Base title="Disclaimer: Information, Not Medical Advice" description="SideByFoods shows public nutrition data. It is not medical or diet advice and is not affiliated with the USDA or the FDA." crumbs={[['Disclaimer', '/disclaimer/']]}>
+  <div class="wrap">
+  <h1 style="margin-top:1rem">Disclaimer</h1>
+  <p class="lead">We show what is in a food. We do not say what you should eat.</p>
+  <Share title="Disclaimer" />
+  <div class="aside-grid"><div class="prose">
+  <dl class="tiles four"><div><dt>Medical advice</dt><dd>No</dd></div><div><dt>Diet advice</dt><dd>No</dd></div><div><dt>Government site</dt><dd>No</dd></div><div><dt>Sells food</dt><dd>No</dd></div></dl>
+  <h2>Not medical or diet advice</h2>
+  <p>Nothing here replaces a doctor or a registered dietitian. If you have diabetes, kidney disease, high blood pressure, an allergy or another condition, or if you are pregnant or feeding a child, ask a professional before you change what you eat.</p>
+  <h2>Allergens</h2>
+  <p>This site does not list allergens. A food without a warning here is not a food without allergens. Read the package, and ask when you eat out.</p>
+  <h2>Food safety</h2>
+  <p>We do not give cooking or storage instructions. For safe temperatures, see <a href="https://www.foodsafety.gov/" rel="noopener">FoodSafety.gov</a>.</p>
+  <h2>No connection to the government</h2>
+  <p>SideByFoods is independent. The USDA and the FDA publish the data we use, and they do not run, review or endorse this site.</p>
+  <h2>Accuracy</h2>
+  <p>The figures are averages from USDA records and are rounded. What is on your plate can differ. For a packaged food, use its own label. Our <a href="/methodology/">methodology</a> explains how we choose each record.</p>
+  <h2>Drawings</h2>
+  <p>The drawings illustrate each food. They do not show the sample that was measured, a portion size or a brand.</p>
+  </div>
+  <SiteNav /></div>
+  </div>
+</Base>

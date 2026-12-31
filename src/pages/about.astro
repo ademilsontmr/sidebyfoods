@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { foods, pairs } from '../lib/data.ts';
+---
+<Base title="About SideByFoods: Independent Food Comparisons" description="SideByFoods is an independent site that puts the nutrition facts of common foods side by side. We sell nothing and recommend nothing." page={{ '@type': 'AboutPage' }} crumbs={[['About', '/about/']]}>
+  <div class="wrap prose">
+  <h1 style="margin-top:1rem">About SideByFoods</h1>
+  <p class="lead">A plain way to see what two foods have in them, on the same scale.</p>
+  <p>SideByFoods covers {foods.length} everyday foods and {pairs.length} written comparisons. Every table lists the same nutrients in the same order, per 100 grams and per serving, so apples and bananas really can be compared.</p>
+  <p>The numbers come from FoodData Central, the public database of the US Department of Agriculture. We did not measure any food ourselves.</p>
+  <p>We mark the highest number in a row because it is easy to miss, not because it is good. More potassium, more fat or more calories can be what one person wants and another avoids, so we do not tell you what to eat.</p>
+  <p>We are not doctors or dietitians, and we sell nothing. See <a href="/methodology/">where the data comes from</a>.</p>
+  <p>Found a mistake? <a href="/contact/">Write to us</a>.</p>
+  </div>
+</Base>

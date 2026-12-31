@@ -1,0 +1,20 @@
+---
+// Changes one food of a comparison, or adds one. A written comparison opens its page. The rest open the tool.
+import { foods, GROUPS, pairs, slug } from '../lib/data.ts';
+import { low, name, type Food } from '../lib/specs.ts';
+import PickFood from './PickFood.astro';
+const { food, keep, label } = Astro.props as { food?: Food; keep: Food[]; label: string };
+const page = (r: Food) => { const p = food && pairs.find((x) => [x.a, x.b].includes(keep[0].id) && [x.a, x.b].includes(r.id)); return p ? `/compare/${slug(p)}/` : undefined; };
+const id = `swap-${food?.id ?? 'add'}`;
+---
+<label class="sr" for={id}>{label}</label>
+<select id={id} class="swap" data-pick={food ? `Change the ${low(food)}` : 'Add a food'} data-keep={keep.map((c) => c.id).join()} data-first={food && keep[0] && food.id === Astro.props.first ? '1' : undefined}>{!food && <option value="">Add a food</option>}{GROUPS.map((g) => { const l = foods.filter((c) => c.group === g && !keep.includes(c)).sort((x, y) => name(x).localeCompare(name(y))); return l.length > 0 && <optgroup label={g}>{l.map((c) => <option value={c.id} selected={c === food} data-page={page(c)}>{name(c)}</option>)}</optgroup>; })}</select>
+<PickFood />
+<script>
+const go = (e: HTMLSelectElement) => { const o = e.selectedOptions[0], k = e.dataset.keep!; if (o.value) location.href = o.dataset.page ?? `/compare/?foods=${e.dataset.first ? `${o.value},${k}` : `${k},${o.value}`}`; };
+document.querySelectorAll<HTMLSelectElement>('select.swap').forEach((e) => {
+  const was = e.value; e.addEventListener('change', () => { if (e.value !== was) go(e); });
+  // Back from another page: the list shows this page's food again.
+  addEventListener('pageshow', () => { e.value = was; });
+});
+</script>

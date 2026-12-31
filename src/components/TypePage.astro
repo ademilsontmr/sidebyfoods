@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import FoodGrid from './FoodGrid.astro';
+import ArticleCard from './ArticleCard.astro';
+import PairCard from './PairCard.astro';
+import { list as articles, some } from '../lib/articles.ts';
+import { foods, byId, pairs, type Type } from '../lib/data.ts';
+import { listSchema } from '../lib/schema.ts';
+import { and, lead, low, name, nutrient, rowOf, show, text, type Food } from '../lib/specs.ts';
+const { t } = Astro.props as { t: Type };
+const list = foods.filter((c) => c.group === t.group), mine = pairs.filter((p) => byId(p.a).group === t.group), say = t.name.toLowerCase();
+const keys = ({ Fruits: ['kcal', 'sugar', 'fiber', 'vitC', 'potassium'], Vegetables: ['kcal', 'fiber', 'vitC', 'vitK', 'potassium'], Grains: ['kcal', 'protein', 'fiber', 'carbs', 'sodium'], 'Meat and fish': ['protein', 'kcal', 'sat', 'sodium', 'b12'], 'Dairy and eggs': ['protein', 'calcium', 'kcal', 'sat', 'sugar'], 'Beans and nuts': ['protein', 'fiber', 'kcal', 'iron', 'magnesium'], 'Fats and oils': ['sat', 'mono', 'poly', 'kcal', 'sodium'] } as Record<string, string[]>)[t.group].map(rowOf);
+const facts = keys.slice(0, 4).map((r) => { const m = lead(list, r.key), l = lead(list, r.key, true); return { q: r.key === 'kcal' ? 'Most and fewest calories' : `Most and least ${nutrient(r)}`, m, l, r }; }).filter((x) => x.m.of > 1);
+const sorts = [['name', 'Name'], ['kcal', 'Fewest calories'], ['protein', 'Most protein'], t.group === 'Fats and oils' || t.group === 'Meat and fish' ? ['fat', 'Most fat'] : ['fiber', 'Most fiber'], ['potassium', 'Most potassium']];
+const reads = some((await articles('guides')).filter((a) => a.data.types.includes(t.path)));
+const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
+---
+<Base title={t.title} description={`${t.intro} ${list.length} side by side.`} image={list[0]?.photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(t.name, list.map((c) => [name(c), `/foods/${c.id}/`])) }} crumbs={[[t.name, t.path]]}>
+  <div class="wrap"><h1 style="margin-top:1rem">Compare {say}</h1><p class="lead">{t.intro}</p>
+  <div class="slide"><div class="sort" role="group" aria-label="Sort foods">{sorts.map(([k, l]) => <button class="chip" type="button" data-sort={k} aria-pressed="false">{l}</button>)}</div><button type="button" class="next" aria-label="Show more sorting options" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+  <section class="block" style="padding-top:.25rem"><h2 class="sr">{t.name}</h2><FoodGrid foods={list} /></section>
+  <section class="block"><h2>{t.name} in numbers</h2><div class="scroll rules" tabindex="0" role="region" aria-label={`${t.name} in numbers`}><table><thead><tr><th scope="col">In 100 g</th>{keys.map((r) => <th scope="col">{r.short ?? r.label}</th>)}</tr></thead><tbody>{list.map((c) => <tr><th scope="row"><a href={`/foods/${c.id}/`}>{name(c)}</a></th>{keys.map((r) => <td>{text(r, c) ?? 'Not listed'}</td>)}</tr>)}</tbody></table></div></section>
+  {mine.length > 0 && <section class="block" id="compared"><h2>{t.name} compared</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
+  <section class="block"><h2>Highest and lowest</h2><div class="picks">{facts.map(({ q, m, l, r }) => <div class="card"><h3>{q}</h3><p>{cap(and(m.who.map(low)))} {m.who.length > 1 || m.who[0].many ? 'have' : 'has'} the most, {show(r, m.best)}{r.key === 'kcal' && ' calories'}. {l.who.length > 3 ? `${l.who.length} of them have ${show(r, l.best)}.` : `${cap(and(l.who.map(low)))} ${l.who.length > 1 || l.who[0].many ? 'have' : 'has'} the least, ${show(r, l.best)}.`}</p></div>)}</div><p class="credit">In 100 g, among the {list.length} foods on this page. <a href="/methodology/">Where the data comes from</a></p></section>
+  {reads.length > 0 && <section class="block"><div class="sec-h"><h2>Guides about {say}</h2><a href="/guides/">All guides</a></div><div class="grid rail phone-3">{reads.map((a) => <ArticleCard a={a} />)}</div></section>}
+  </div>
+</Base>
+<script>
+// The arrow shows only while there are buttons hidden past the right edge.
+const row = document.querySelector<HTMLElement>('.slide .sort')!, next = document.querySelector<HTMLButtonElement>('.next')!;
+const arrow = () => { next.hidden = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4; };
+row.addEventListener('scroll', arrow, { passive: true });
+new ResizeObserver(arrow).observe(row);
+document.fonts?.ready.then(arrow);
+next.addEventListener('click', () => row.scrollBy({ left: row.clientWidth * 0.7, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }));
+const b = [...document.querySelectorAll<HTMLButtonElement>('[data-sort]')];
+b.forEach((x) => x.addEventListener('click', () => { const k = x.dataset.sort!; b.forEach((y) => y.setAttribute('aria-pressed', String(x === y))); document.querySelectorAll('.foods').forEach((g) => { g.append(...[...g.querySelectorAll('.foodcard')].sort((m, n) => { const at = (e: Element) => (e as HTMLElement).dataset, v = (e: Element) => +(at(e)[k] ?? 0); return k === 'name' ? at(m).name!.localeCompare(at(n).name!) : k === 'kcal' ? v(m) - v(n) : v(n) - v(m); })); g.dispatchEvent(new Event('relist')); }); }));
+</script>

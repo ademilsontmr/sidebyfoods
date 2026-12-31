@@ -1,0 +1,10 @@
+{
+ "note": "Foods with a drawing and no numbers yet. The search is needed where fdc is 0. The portions of every food are also still to be fetched.",
+ "foods": [
+  { "id": "white-bread", "fdc": 174924, "state": "Sliced, as sold" }, { "id": "whole-wheat-bread", "fdc": 172688, "state": "Sliced, as sold" },
+  { "id": "corn-tortilla", "fdc": 0, "state": "As sold" }, { "id": "flour-tortilla", "fdc": 0, "state": "As sold" }, { "id": "tuna", "fdc": 0, "state": "Light, in water, drained" },
+  { "id": "whole-milk", "fdc": 171265, "state": "3.25% fat" }, { "id": "skim-milk", "fdc": 171269, "state": "Fat free" }, { "id": "cheddar-cheese", "fdc": 173414, "state": "As sold" }, { "id": "cottage-cheese", "fdc": 172179, "state": "Creamed, 4% fat" },
+  { "id": "almonds", "fdc": 170567, "state": "Raw" }, { "id": "walnuts", "fdc": 170187, "state": "English, raw" }, { "id": "cashews", "fdc": 170162 }, { "id": "peanuts", "fdc": 172430 }, { "id": "peanut-butter", "fdc": 172470 },
+  { "id": "butter", "fdc": 173410 }, { "id": "coconut-oil", "fdc": 171412 }
+ ]
+}

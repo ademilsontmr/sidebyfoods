@@ -1,0 +1,9 @@
+---
+// A written comparison (p), or two foods that open in the comparison tool (two). The line comes from their numbers.
+import Photo from './Photo.astro';
+import { byId, slug } from '../lib/data.ts';
+import { name, versus, type Food } from '../lib/specs.ts';
+const { p, two } = Astro.props as { p?: Parameters<typeof slug>[0]; two?: [Food, Food] };
+const [a, b] = two ?? [byId(p!.a), byId(p!.b)];
+---
+<a class="card pair" href={p ? `/compare/${slug(p)}/` : `/compare/?foods=${a.id},${b.id}`} rel={p ? undefined : 'nofollow'}><span class="two"><Photo food={a} /><Photo food={b} /><span class="vs" aria-hidden="true">VS</span></span><h3>{name(a)} vs {name(b)}</h3><p>{versus(a, b)}</p></a>

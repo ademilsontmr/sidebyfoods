@@ -1,0 +1,366 @@
+[
+ {
+  "a": "apple",
+  "b": "banana",
+  "text": [
+   [
+    "Why the banana has more calories",
+    "A banana holds less water than an apple, so more of its weight is carbohydrate. That is also why it feels denser. Fiber is close in both, while potassium, magnesium and vitamin B6 are where the banana pulls ahead."
+   ],
+   [
+    "Size and ripeness",
+    "A medium banana without its peel and a medium apple do not weigh the same. Switch the table to a serving to see one fruit against the other. Ripeness matters more for the banana: its starch becomes sugar as the peel gets spots, with the total carbohydrate nearly unchanged."
+   ]
+  ]
+ },
+ {
+  "a": "white-rice",
+  "b": "brown-rice",
+  "text": [
+   [
+    "Same grain, one layer apart",
+    "Brown rice keeps the bran and the germ, and white rice has them milled off. Fiber, magnesium and phosphorus live in those layers. The starchy center is the same, which is why calories, carbohydrate and protein are so close."
+   ],
+   [
+    "The enrichment effect",
+    "White rice comes out ahead in folate and iron, and that is not from the grain. In the US most white rice is enriched, with iron and B vitamins sprayed on after milling. An imported bag may not be. Brown rice is not enriched, so its numbers are only what grew in the field."
+   ]
+  ]
+ },
+ {
+  "a": "potato",
+  "b": "sweet-potato",
+  "text": [
+   [
+    "Two plants that share a word",
+    "They are not related. A potato is a swollen stem of the nightshade family, and a sweet potato is the root of a morning glory. In 100 g baked, calories and carbohydrate nearly tie."
+   ],
+   [
+    "Starch, sugar and orange",
+    "Sweet potatoes hold more sugar, and baking adds to it by breaking starch into maltose. The orange pigment is beta-carotene, which gives them the large figure for vitamin A. The potato in this comparison was measured with its skin and the sweet potato without, so the fiber gap would be wider if both kept it."
+   ]
+  ]
+ },
+ {
+  "a": "chicken-breast",
+  "b": "chicken-thigh",
+  "text": [
+   [
+    "White meat, dark meat",
+    "Breast muscle works in short bursts and thigh muscle works all day. The thigh stores more fat and more iron-carrying myoglobin for that. The result in the table is more fat, zinc and cholesterol in the thigh, and more protein and niacin in the breast."
+   ],
+   [
+    "Both without skin",
+    "Skin was removed before measuring. Leaving it on adds mostly fat, and it narrows or widens the gap depending on how the bird is cooked. The breast also dries out sooner, since it has less fat to hold on to."
+   ]
+  ]
+ },
+ {
+  "a": "plain-yogurt",
+  "b": "greek-yogurt",
+  "text": [
+   [
+    "One extra step",
+    "Greek yogurt starts out as plain yogurt and is then strained. Liquid whey drains off, so the protein left behind is packed into less weight. Some lactose and some calcium go down the drain with the whey."
+   ],
+   [
+    "Compare the same fat level",
+    "Both columns here are made from whole milk. On the shelf, one cup may be nonfat and the next full fat, and that can matter more than the straining. Fruit flavors add sugar to either one, listed as added sugars on the label."
+   ]
+  ]
+ },
+ {
+  "a": "spinach",
+  "b": "kale",
+  "text": [
+   [
+    "Two dark leaves",
+    "Both have a lot of vitamin K and vitamin A, and very few calories. Spinach has more folate, iron and magnesium. Kale has far more vitamin C and calcium."
+   ],
+   [
+    "How much is absorbed",
+    "Spinach contains oxalic acid, which holds on to its calcium and part of its iron. Kale has little of it. So the calcium gap is larger in practice than on paper. Also keep the volume in mind: a cup of raw leaves of either one weighs a small fraction of 100 g."
+   ]
+  ]
+ },
+ {
+  "a": "broccoli",
+  "b": "cauliflower",
+  "text": [
+   [
+    "Same species, different color",
+    "Broccoli and cauliflower were bred from the same wild cabbage. Broccoli kept its chlorophyll, and vitamin K and the vitamin A pigments come with the green. The white head of a cauliflower is shaded by its leaves and has little of either."
+   ],
+   [
+    "Where they meet",
+    "Both are raw here, with a similar amount of folate. Cauliflower has somewhat fewer calories and carbs. Boiling takes vitamin C out of both of them, since it moves into the water."
+   ]
+  ]
+ },
+ {
+  "a": "quinoa",
+  "b": "brown-rice",
+  "text": [
+   [
+    "A seed and a grain",
+    "Cooked, the two have nearly the same calories. Quinoa has more protein, fiber, magnesium and folate. Brown rice has more carbohydrate and more niacin."
+   ],
+   [
+    "On the plate",
+    "Quinoa swells to about three times its dry volume and rice does much the same, so the dry cup is not a guide to the cooked one. Neither has gluten. Quinoa needs a rinse to wash off its bitter coating unless the package says it was done."
+   ]
+  ]
+ },
+ {
+  "a": "avocado",
+  "b": "banana",
+  "text": [
+   [
+    "Fat in one, sugar in the other",
+    "They are both soft and creamy for opposite reasons. The avocado is smooth because of its oil, and the banana because of its starch and sugar. An avocado has several times the fiber as well."
+   ],
+   [
+    "The potassium question",
+    "The banana has the fame, and the avocado has the higher number in 100 g. By piece, the answer depends on the size of each fruit, since half an avocado is a more usual amount than a whole one. The serving column shows that."
+   ]
+  ]
+ },
+ {
+  "a": "chicken-breast",
+  "b": "turkey-breast",
+  "text": [
+   [
+    "Two lean white meats",
+    "Without skin, these are among the leanest meats in the store. Chicken breast has slightly more protein, fat and calories. Turkey has more vitamin B12 and zinc."
+   ],
+   [
+    "Roasted, not sliced from a package",
+    "Both columns are plain roasted meat. Deli chicken and deli turkey are cured or seasoned, with water and salt added, so their protein is lower and their sodium much higher. A label that reads \"contains up to 15% of a solution\" means the raw meat was injected with broth."
+   ]
+  ]
+ },
+ {
+  "a": "ground-beef",
+  "b": "lean-ground-beef",
+  "text": [
+   [
+    "The numbers on the pack are raw",
+    "80% and 90% lean describe the meat before cooking. A burger loses fat in the pan, and the fattier one loses more. After broiling, the distance between the two is smaller than ten points of fat."
+   ],
+   [
+    "What stays the same",
+    "Protein, iron, zinc and vitamin B12 belong to the lean part, so both patties have about the same. The leaner one has a little more water and mineral in each bite. Draining the pan or blotting the meat takes out more fat from either."
+   ]
+  ]
+ },
+ {
+  "a": "strawberries",
+  "b": "blueberries",
+  "text": [
+   [
+    "Water against sugar",
+    "Strawberries are the more watery of the two, so they have fewer calories and about half the sugar. They have around six times the vitamin C. Blueberries have more vitamin K and a little more fiber."
+   ],
+   [
+    "A cup of each",
+    "Blueberries are small and pack together with little air, while whole strawberries leave gaps, so equal cups do not weigh the same. Sliced strawberries fill a cup better. Frozen berries without sugar are close to these fresh ones."
+   ]
+  ]
+ },
+ {
+  "a": "apple",
+  "b": "orange",
+  "text": [
+   [
+    "Not so hard to compare",
+    "Calories, sugar and fiber are close enough to call it a draw. The orange has more water and a bit less sugar. Vitamin C sets them apart, with the orange having over ten times as much, plus more folate, potassium and calcium."
+   ],
+   [
+    "Peel on, peel off",
+    "The apple was measured with its skin, where part of its fiber is. The orange was measured without its peel. As juice, both lose nearly all their fiber and keep their sugar."
+   ]
+  ]
+ },
+ {
+  "a": "pasta",
+  "b": "white-rice",
+  "text": [
+   [
+    "Wheat has the protein",
+    "Pasta is made from durum wheat, which is rich in gluten, a protein. That puts it at about twice the protein of rice. Pasta also holds less water once cooked, so it has more calories in the same weight."
+   ],
+   [
+    "Both are enriched",
+    "In the US, folic acid, iron and other B vitamins are added to most white rice and most pasta. Those rows show the additions rather than the grain. Rice has no gluten. The sauce often outweighs any difference between the two."
+   ]
+  ]
+ },
+ {
+  "a": "pasta",
+  "b": "whole-wheat-pasta",
+  "text": [
+   [
+    "Bran in the dough",
+    "Whole wheat pasta uses the entire grain. Fiber doubles and magnesium triples, while calories and protein barely move. The bran also makes it darker and firmer."
+   ],
+   [
+    "Folate goes the other way",
+    "Regular pasta is enriched with folic acid and the whole wheat kind normally is not. Boxes labeled \"multigrain\" or \"made with whole grain\" can be mostly refined flour. The fiber line of the label settles it."
+   ]
+  ]
+ },
+ {
+  "a": "black-beans",
+  "b": "chickpeas",
+  "text": [
+   [
+    "Lean bean, richer bean",
+    "Protein is identical in the two records. Chickpeas have more fat than most beans, so they also have more calories. Black beans have a little more fiber and more magnesium, and chickpeas more iron and calcium."
+   ],
+   [
+    "Dry or canned",
+    "Both were boiled from dry with no salt. The canned versions sit in salted water, and rinsing takes away part of the sodium. As hummus, chickpeas come with sesame paste and oil, so they are no longer the food in this table."
+   ]
+  ]
+ },
+ {
+  "a": "lentils",
+  "b": "black-beans",
+  "text": [
+   [
+    "Close cousins",
+    "Protein and folate are high in both and almost equal. Lentils have fewer calories and carbs, and more iron. Black beans have twice the magnesium and slightly more fiber."
+   ],
+   [
+    "Time in the pot",
+    "Lentils are thin and cook in under half an hour without soaking. Dry black beans usually soak first and then simmer for an hour or more. A pressure cooker shortens that. Red lentils, sold without their skins, have less fiber than the ones here."
+   ]
+  ]
+ },
+ {
+  "a": "romaine-lettuce",
+  "b": "iceberg-lettuce",
+  "text": [
+   [
+    "Light reaches one of them",
+    "Romaine leaves stand open and turn dark green. Iceberg closes into a ball and its inner leaves stay pale. Vitamin K, vitamin A and folate are several times higher in romaine because of that."
+   ],
+   [
+    "Similar in everything else",
+    "Both are around 95% water, with so few calories that the dressing decides the total. A bowl of salad has about 85 g of leaves, a little under the 100 g of this table."
+   ]
+  ]
+ },
+ {
+  "a": "cucumber",
+  "b": "zucchini",
+  "text": [
+   [
+    "Look-alikes from one family",
+    "Both belong to the gourd family and were measured raw with their skins. They are roughly 95% water. Zucchini has more potassium, folate and vitamin C, and cucumber more vitamin K."
+   ],
+   [
+    "Raw and cooked",
+    "Cucumber is nearly always eaten raw, so its numbers hold on the plate. Zucchini usually goes to the pan. There it loses water, some vitamin C, and picks up whatever oil is used."
+   ]
+  ]
+ },
+ {
+  "a": "kiwi",
+  "b": "orange",
+  "text": [
+   [
+    "Vitamin C, twice",
+    "The orange is the fruit people name for vitamin C, and green kiwi has far more in the same weight. It also has more fiber, potassium and vitamin K."
+   ],
+   [
+    "Fruit for fruit",
+    "A kiwi is much smaller than an orange. Two kiwis come close to the weight of one medium orange, so a serving tells a different story from 100 g. The orange has a bit fewer calories and more thiamin."
+   ]
+  ]
+ },
+ {
+  "a": "apple",
+  "b": "pear",
+  "text": [
+   [
+    "Hard to tell apart",
+    "Water, sugar and calories nearly match. The pear has more fiber, helped by the gritty cells in its flesh. Neither one has much vitamin C."
+   ],
+   [
+    "Eating the skin",
+    "In both fruits, peeling lowers the fiber. A pear ripens after it is picked, from the stem down, and gets sweeter as its starch turns to sugar. An apple is picked ripe and slowly loses crunch in storage."
+   ]
+  ]
+ },
+ {
+  "a": "salmon",
+  "b": "chicken-breast",
+  "text": [
+   [
+    "More protein or more fat",
+    "Chicken breast has more protein in the same weight and about a third of the fat. The fat in salmon is what adds calories, and most of it is unsaturated."
+   ],
+   [
+    "What each one is known for",
+    "Salmon has vitamin D and vitamin B12 in amounts that chicken does not come near. Chicken has more niacin. Wild salmon is leaner than the farmed fish shown here, and chicken with its skin is fattier than the breast shown here."
+   ]
+  ]
+ },
+ {
+  "a": "tofu",
+  "b": "chicken-breast",
+  "text": [
+   [
+    "Plant and animal protein",
+    "Firm tofu has a little over half the protein of roasted chicken in the same weight. Both contain all the essential amino acids. Chicken has no carbohydrate, and tofu has a small amount, most of it fiber."
+   ],
+   [
+    "Calcium comes from the recipe",
+    "The high calcium of this tofu comes from calcium sulfate, used to set it. Other tofu can have far less. Chicken has vitamin B12, which tofu lacks unless it is added. Tofu soaks up marinades and frying oil, so the cooked dish can move away from this column."
+   ]
+  ]
+ },
+ {
+  "a": "cod",
+  "b": "tilapia",
+  "text": [
+   [
+    "Two mild white fish",
+    "Cod comes from cold seas, and most tilapia is farmed in fresh water. Cod is the leaner one. Tilapia has more protein, vitamin D, potassium and vitamin B12."
+   ],
+   [
+    "Omega-3 is low in both",
+    "Lean fish have little fat to hold it. Oily fish such as salmon are on another level. Breading changes more than the choice of fish does, since it brings flour and frying oil. Both columns here are plain fillets cooked with dry heat."
+   ]
+  ]
+ },
+ {
+  "a": "oatmeal",
+  "b": "quinoa",
+  "text": [
+   [
+    "A wet bowl and a dry one",
+    "Oatmeal takes in a lot of water, so 100 g of it has fewer calories than 100 g of cooked quinoa. Most other rows follow: quinoa looks richer in protein, fiber and minerals mainly because it is less diluted."
+   ],
+   [
+    "A closer look at a serving",
+    "A bowl of oatmeal weighs more than a scoop of quinoa. Switch the table to servings to bring the two nearer. Oats have beta-glucan, a fiber that dissolves and thickens the bowl. Quinoa has all the essential amino acids."
+   ]
+  ]
+ },
+ {
+  "a": "shrimp",
+  "b": "salmon",
+  "text": [
+   [
+    "Lean against oily",
+    "The two match in protein. Shrimp has almost no fat, so it has about half the calories. Salmon has the omega-3 fats and the vitamin D that go with an oily fish."
+   ],
+   [
+    "Cholesterol",
+    "Shrimp has three times the cholesterol of salmon and very little saturated fat. The USDA record for shrimp lists no vitamins, so those rows show a number for salmon only. That is a gap in the data and does not mean a zero."
+   ]
+  ]
+ }
+]

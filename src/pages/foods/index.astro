@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import FoodGrid from '../../components/FoodGrid.astro';
+import { foods, GROUPS } from '../../lib/data.ts';
+import { listSchema } from '../../lib/schema.ts';
+import { name } from '../../lib/specs.ts';
+import { wordsOf } from '../../lib/words.ts';
+const words = Object.fromEntries(foods.map((c) => [c.id, wordsOf(c)]));
+const anchor = (g: string) => g.toLowerCase().replace(/\W+/g, '-');
+---
+<Base title={`Nutrition Facts of ${foods.length} Common Foods`} description={`Calories, protein, carbs and fiber of ${foods.length} common foods, by type, from USDA data. Search for one or pick up to four to compare.`} page={{ '@type': 'CollectionPage', mainEntity: listSchema('All foods', GROUPS.flatMap((g) => foods.filter((c) => c.group === g)).map((c) => [name(c), `/foods/${c.id}/`])) }} crumbs={[['All foods', '/foods/']]}>
+  <div class="wrap"><h1 style="margin-top:1rem">All the foods we compare</h1><p class="lead">{foods.length} everyday foods, with the calories in 100 g of each one, the way it is eaten.</p>
+  <div class="find"><label for="find">Find a food</label><input type="search" id="find" data-words={JSON.stringify(words)} placeholder="Try apple, rice or salmon" autocomplete="off" spellcheck="false"><p id="none" role="status"></p></div>
+  <nav class="jump" aria-label="On this page">{GROUPS.map((g) => <a href={`#${anchor(g)}`}>{g}</a>)}</nav>
+  {GROUPS.map((g) => <section class="block" id={anchor(g)}><h2>{g}</h2><FoodGrid foods={foods.filter((c) => c.group === g)} /></section>)}</div>
+</Base>
+<script>
+import { match } from '../../lib/words.ts';
+const box = document.querySelector<HTMLInputElement>('#find')!, words = JSON.parse(box.dataset.words!) as Record<string, string>, none = document.getElementById('none')!, jump = document.querySelector<HTMLElement>('.jump')!;
+const run = () => {
+  const q = box.value.trim(); let n = 0;
+  document.querySelectorAll<HTMLElement>('.foods').forEach((g) => { let any = 0; g.querySelectorAll<HTMLElement>('.foodcard').forEach((c) => { const ok = match(words[c.dataset.id!], q) >= 0; c.hidden = !ok; any += +ok; }); g.toggleAttribute('data-all', q.length > 0); g.dispatchEvent(new Event('relist')); g.parentElement!.hidden = !any; n += any; });
+  jump.hidden = q.length > 0; none.textContent = !q.length ? '' : n ? `${n} ${n === 1 ? 'food' : 'foods'} found` : 'No food matches. Try a brand or a shorter name.';
+};
+box.addEventListener('input', run); addEventListener('pageshow', run);
+</script>

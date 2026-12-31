@@ -1,0 +1,41 @@
+---
+import { byId, foods, GROUPS, HERO } from '../lib/data.ts';
+import { duelFacts, name, photoHtml, type Food } from '../lib/specs.ts';
+import Photo from './Photo.astro';
+import PickFood from './PickFood.astro';
+const { sets = null } = Astro.props;
+const [a, b] = HERO[0]?.map((c) => c.id) ?? foods.slice(0, 2).map((c) => c.id);
+const slim = foods.map(({ id, name, photo, n }) => ({ id, name, photo, n: { kcal: n.kcal, protein: n.protein, carbs: n.carbs, fat: n.fat } }));
+const ready = (sets?.length ? sets : null)?.map((p: [Food, Food]) => ({ id: p.map((c) => c.id), face: p.map((c) => photoHtml(c, true)), facts: duelFacts(p[0], p[1]) }));
+const start = duelFacts(byId(a), byId(b));
+---
+<form class="duel" action="/compare/" method="get" data-foods={JSON.stringify(slim)}>
+  <div class="two">
+  {[['a', 'First food', a], ['b', 'Second food', b]].map(([id, l, v], i) => <div><div class="face">{ready ? <noscript><Photo food={byId(v)} eager /></noscript> : <Fragment set:html={photoHtml(byId(v), true)} />}</div><label for={`p-${id}`}>{l}</label><select id={`p-${id}`} name={id} data-pick>{GROUPS.map((m) => <optgroup label={m}>{foods.filter((c) => c.group === m).map((c) => <option value={c.id} selected={c.id === v}>{name(c)}</option>)}</optgroup>)}</select><dl set:html={start[i]} /></div>)}
+  <span class="vs" aria-hidden="true">VS</span>
+  </div>
+  <p class="per100">In 100 g of each</p>
+  <button class="btn">Compare these foods</button>
+</form>
+<PickFood />
+{ready && <script is:inline define:vars={{ ready }}>
+// Each visit starts with other foods. It runs before the page is drawn, so nothing changes in front of the visitor.
+{
+  const f = document.querySelector('.duel'), sel = [...f.querySelectorAll('select')], back = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
+  let i = Math.floor(Math.random() * ready.length);
+  try { const last = parseInt(localStorage.getItem('hero') ?? '', 10); if (last >= 0) i = (last + (back ? 0 : 1)) % ready.length; localStorage.setItem('hero', String(i)); } catch {}
+  // Back from another page: the browser puts back the foods that were chosen, and the script below draws them.
+  f.querySelectorAll('.face').forEach((el, k) => { el.innerHTML = ready[i].face[k]; });
+  f.querySelectorAll('dl').forEach((el, k) => { el.innerHTML = ready[i].facts[k]; });
+  if (!back) sel.forEach((s, k) => { s.value = ready[i].id[k]; });
+}
+</script>}
+<script>
+import { duelFacts, photoHtml, type Food } from '../lib/specs.ts';
+document.querySelectorAll<HTMLFormElement>('.duel').forEach((f) => {
+  const foods = JSON.parse(f.dataset.foods!) as Food[], sel = [...f.querySelectorAll('select')];
+  const show = (only?: EventTarget | null) => { const two = sel.map((s) => foods.find((c) => c.id === s.value)!), facts = duelFacts(two[0], two[1]); sel.forEach((s, i) => { const box = s.parentElement!; if (!only || only === s) box.querySelector('.face')!.innerHTML = photoHtml(two[i], true); box.querySelector('dl')!.innerHTML = facts[i]; }); };
+  f.addEventListener('change', (e) => show(e.target));
+  window.addEventListener('pageshow', () => show());
+});
+</script>

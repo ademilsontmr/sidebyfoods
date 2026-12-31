@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Where Our Nutrition Data Comes From" description="How SideByFoods uses USDA FoodData Central: which record we pick for each food, what 100 g and a serving mean, and what the numbers leave out." crumbs={[['Where the data comes from', '/methodology/']]}>
+  <div class="wrap prose">
+  <h1 style="margin-top:1rem">Where the data comes from</h1>
+  <h2>One public source</h2>
+  <p>Every nutrition number on this site comes from <a href="https://fdc.nal.usda.gov/" rel="noopener">FoodData Central</a>, the food database of the US Department of Agriculture (USDA). Its data is in the public domain. We use the collection called SR Legacy, because it covers common foods with the longest list of vitamins and minerals. The USDA made its last update to that collection in 2018.</p>
+  <p>Each food page names the exact record it uses and links to it, so you can check any number.</p>
+  <h2>Which version of a food</h2>
+  <p>One food can have dozens of records. We pick the plain version that people eat: fruit raw, rice and beans cooked, meat roasted or broiled, with no breading and no added salt when the USDA has such a record. The state is written under the name in every table.</p>
+  <h2>Per 100 grams and per serving</h2>
+  <p>100 grams, about 3.5 ounces, puts every food on the same scale. It also has a trap: nobody eats 100 grams of olive oil at once. That is why each table can switch to a serving, such as one medium apple or one tablespoon of oil. Portion weights are the ones in the same USDA record.</p>
+  <h2>Water changes everything</h2>
+  <p>A cooked grain of rice holds far more water than an almond. Two foods can look far apart in 100 grams mostly because one of them is wetter. The amount of water is in the first rows of each table.</p>
+  <h2>Daily Values</h2>
+  <p>The percentages use the <a href="https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels" rel="noopener">Daily Values of the FDA</a>, the same ones on food labels in the US. They describe a 2,000-calorie day for people aged 4 and older. Your own needs may be higher or lower. Calories, total sugars and unsaturated fats have no Daily Value.</p>
+  <h2>The highest number</h2>
+  <p>We shade the highest number in a row. If a food has no number for that nutrient, or if all are equal, nothing is shaded. It is a reading aid and not a grade.</p>
+  <h2>What the numbers cannot tell you</h2>
+  <p>They are averages. A real apple changes with its variety, size, soil and time in storage. Cooking changes foods too. "Not listed" means the USDA record has no number, which is not the same as zero. The tables also leave out allergens, additives and how much of a nutrient the body absorbs.</p>
+  <h2>Packaged foods</h2>
+  <p>Bread, yogurt, cheese, tortillas and canned fish differ from brand to brand. Our numbers describe a typical product, so the label of the package in your hand wins.</p>
+  <h2>Rounding</h2>
+  <p>We round to keep the tables readable. Amounts for a serving are worked out from the USDA number before rounding.</p>
+  <h2>Drawings</h2>
+  <p>Each food has a drawing made for this site. It shows the food in general, not the sample that was measured, and its size says nothing about a serving.</p>
+  </div>
+</Base>
