@@ -101,5 +101,32 @@
    "https://medlineplus.gov/ency/article/002415.htm",
    "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease"
   ]
+ },
+ {
+  "t": "2026-12-31T21:59:15.061Z",
+  "date": "2026-12-31",
+  "kind": "fix",
+  "path": "/foods/apple/",
+  "title": "Apple",
+  "new": false,
+  "changed": true,
+  "facts": 37,
+  "what": [
+   "Troquei 'o registro é uma média de maçãs comuns' (sem fonte): o registro não nomeia variedade, e Granny Smith e Fuji têm mais calorias que ele",
+   "Casca, purê e suco: agora com os números do USDA para cada um",
+   "Comparação com a pera: a pera amadurece de dentro para fora, e não a partir do cabo",
+   "Comparação com a banana: tirei afirmações sem fonte sobre parecer mais densa e sobre o carboidrato não mudar ao amadurecer"
+  ],
+  "sources": [
+   "https://fdc.nal.usda.gov/food-details/171689/nutrients",
+   "https://fdc.nal.usda.gov/food-details/167772/nutrients",
+   "https://fdc.nal.usda.gov/food-details/173933/nutrients",
+   "https://fdc.nal.usda.gov/food-details/168203/nutrients",
+   "https://fdc.nal.usda.gov/food-details/167793/nutrients",
+   "https://planttalk.colostate.edu/topics/fruits/1220-harvesting-pears/",
+   "https://www.purdue.edu/hla/sites/yardandgarden/pears-best-ripened-off-the-tree/",
+   "https://extension.psu.edu/fruit-harvest-determining-apple-fruit-maturity-and-optimal-harvest-date",
+   "https://fdc.nal.usda.gov/food-details/171688/nutrients"
+  ]
  }
 ]
