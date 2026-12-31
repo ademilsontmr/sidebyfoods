@@ -57,7 +57,7 @@ Four files:
 
 - Front matter: `title` (up to 80 characters, with the name of the food). Then an opening paragraph and 3 to 5 sections with `###` headings, plain paragraphs only.
 - 150 to 350 words, as long as the food needs. Every sentence tells something about this food that the table alone does not: where its calories come from, what stands out against foods of the same type, what the record includes and leaves out, what cooking, drying, peeling, ripeness, salting or draining changes, how the portion changes the picture.
-- Numbers only of this food and of foods of the site that you name. Another number that a quote proves goes also in `said: [40]` in the front matter.
+- Numbers only of this food and of foods of the site that you name. In 100 g or in one of their own portions, with the weight of the portion. Another number that a quote proves goes also in `said: [40]` in the front matter.
 - No rankings such as "the most of any fruit here": new pages arrive every day.
 - At least one quote in `proof` from a page of the US government, for what the text says besides numbers. What no source says, and is not plain common knowledge, stays out.
 - No heading, opening or sentence that another page has. The check compares them all.
