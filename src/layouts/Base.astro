@@ -4,8 +4,7 @@ import text from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2
 import '../styles/site.css';
 import Logo from '../components/Logo.astro';
 import Icon from '../components/Icon.astro';
-import { byId, pairs, slug, TYPES } from '../lib/data.ts';
-import { name } from '../lib/specs.ts';
+import { TYPES } from '../lib/data.ts';
 import { ORG, SITE } from '../lib/schema.ts';
 import { list } from '../lib/articles.ts';
 import dates from '../data/lastmod.json';
@@ -28,7 +27,7 @@ const here = Astro.url.pathname;
 const reads = ([['news', 'News'], ['guides', 'Guides']] as const).filter((_, i) => counts[i]).map(([k, n]) => ({ url: `/${k}/`, icon: k === 'news' ? 'news' : 'book', name: n }));
 const cur = (u: string) => (here === u || (['/compare/', '/news/', '/guides/'].includes(u) && here.startsWith(u)) ? 'page' : undefined);
 // The comparisons in the footer: short names, so each one stays on a single line.
-const popular = ['apple-vs-banana', 'white-rice-vs-brown-rice', 'butter-vs-margarine', 'chicken-breast-vs-chicken-thigh', 'potato-vs-sweet-potato', 'almonds-vs-walnuts'].flatMap((s) => pairs.find((p) => slug(p) === s) ?? []);
+const popular = [['apple-vs-banana', 'Apple vs Banana'], ['white-rice-vs-brown-rice', 'White rice vs Brown rice'], ['chicken-breast-vs-chicken-thigh', 'Chicken breast vs Thigh'], ['potato-vs-sweet-potato', 'Potato vs Sweet potato'], ['broccoli-vs-cauliflower', 'Broccoli vs Cauliflower'], ['spinach-vs-kale', 'Spinach vs Kale']];
 ---
 <!doctype html>
 <html lang="en-US">
@@ -57,7 +56,7 @@ const popular = ['apple-vs-banana', 'white-rice-vs-brown-rice', 'butter-vs-marga
 <footer><div class="wrap">
 <div class="fcols"><div><a class="brand" href="/"><Logo /><span>SideBy<b>Foods</b></span></a><p style="margin-top:.6rem;max-width:22rem">Calories, protein, vitamins and minerals of common foods, side by side.</p></div>
 <div><h2>Compare</h2><ul><li><a href="/compare/">Compare any foods</a></li>{TYPES.map((t) => <li><a href={t.path}>{t.name}</a></li>)}</ul></div>
-<div><h2>Popular</h2><ul>{popular.map((p) => <li><a href={`/compare/${slug(p)}/`}>{name(byId(p.a))} vs {name(byId(p.b))}</a></li>)}</ul></div>
+<div><h2>Popular</h2><ul>{popular.map(([s, label]) => <li><a href={`/compare/${s}/`}>{label}</a></li>)}</ul></div>
 <div><h2>SideByFoods</h2><ul><li><a href="/foods/">All foods</a></li>{reads.map((r) => <li><a href={r.url}>{r.name}</a></li>)}<li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/methodology/">Where the data comes from</a></li></ul></div></div>
 <div class="fine"><p>Nutrition figures come from USDA FoodData Central, and Daily Values from the FDA. <a href="/methodology/">How we use them</a>.</p><p>SideByFoods is independent and is not affiliated with the USDA or the FDA. It shows numbers and gives no medical or diet advice. Amounts vary with the variety, the season and the cooking, so check the label of what you buy.</p></div>
 <nav class="legal" aria-label="Legal"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/advertising-disclosure/">Ad disclosure</a><a href="#main">Back to top</a></nav>
