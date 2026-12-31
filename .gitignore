@@ -4,5 +4,5 @@ dist
 .DS_Store
 .env*
 .wrangler
-daily/photo.png
+daily/drawing.png
 daily/images.txt

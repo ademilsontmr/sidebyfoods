@@ -18,11 +18,11 @@ sources:
   - { name: "USDA FoodData Central: chia seeds", url: "https://fdc.nal.usda.gov/food-details/170554/nutrients" }
   - { name: "USDA FoodData Central: raspberries", url: "https://fdc.nal.usda.gov/food-details/167755/nutrients" }
 ---
-Beans and lentils are far ahead of everything else on this site. A cup of either one gives you about half of the Daily Value, which is 28 g. Fruit, whole grains and nuts follow.
+Beans and lentils are far ahead of the other foods in the table below. A cup of either one gives you about half of the Daily Value, which is 28 g. Fruit, whole grains and nuts follow.
 
 ## The list, by portion
 
-These are the 14 foods on our site with the most fiber in a usual portion, from USDA data.
+Here are 14 common foods with their fiber in a usual portion, from USDA data.
 
 | Food | Portion | Fiber | Daily Value |
 | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ Look at the portion before comparing two lines. The beans, grains and vegetables
 
 By weight, [almonds](/foods/almonds/) are first with 12.5 g, followed by [black beans](/foods/black-beans/) with 8.7 g and [peanuts](/foods/peanuts/) with 8.5 g. Nuts are dense and dry. An ounce of almonds has 3.5 g, far less than a cup of beans.
 
-Some foods we don't list yet stand out in the USDA database. Dried chia seeds have 34.4 g in 100 g, or 9.8 g in an ounce. Air-popped popcorn has 14.5 g in 100 g, but a cup of it weighs just 8 g. Raspberries have 6.5 g, and a cup of them 8 g.
+Some other foods stand out in the USDA database. Dried chia seeds have 34.4 g in 100 g, or 9.8 g in an ounce. Air-popped popcorn has 14.5 g in 100 g, but a cup of it weighs just 8 g. Raspberries have 6.5 g, and a cup of them 8 g.
 
 ## What "high in fiber" means on a package
 

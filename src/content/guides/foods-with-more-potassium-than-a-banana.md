@@ -8,7 +8,7 @@ types: [/fruits/, /vegetables/]
 short:
   - "One medium banana has 422 mg of potassium, 9% of the Daily Value."
   - "One medium baked potato with its skin has 926 mg."
-  - "By usual portion, 6 of the 69 foods on this site have more than a banana. By weight, 13 do."
+  - "Lentils, black beans, sweet potatoes, avocado and chickpeas also pass a banana in a usual portion."
 sources:
   - { name: "FDA: Daily Values, the full list", url: "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels" }
   - { name: "MedlinePlus: potassium in diet", url: "https://medlineplus.gov/ency/article/002413.htm" }
@@ -21,7 +21,7 @@ Bananas are the food most people name for potassium. They do have a fair amount:
 
 ## By the portion
 
-This table has the foods on our site that pass a medium banana in a usual portion. All numbers come from the USDA.
+These six foods pass a medium banana in a usual portion. All numbers come from the USDA.
 
 | Food | Portion | Potassium | In 100 g |
 | --- | --- | --- | --- |
@@ -37,15 +37,15 @@ The potato leads by a wide margin. The one measured was baked and eaten with the
 
 ## By weight, the order changes
 
-Portions decide a lot. In 100 g, a banana has 358 mg, and 13 of our foods have more. Nuts are at the top: [almonds](/foods/almonds/) have 733 mg and [peanuts](/foods/peanuts/) 705 mg.
+Portions decide a lot. In 100 g, a banana has 358 mg, and several nuts and vegetables have more: [almonds](/foods/almonds/) have 733 mg and [peanuts](/foods/peanuts/) 705 mg.
 
 But 100 g of nuts is more than three times the usual one-ounce portion. One ounce of almonds has 208 mg, half of what a banana gives you, along with 164 calories.
 
 [Spinach](/foods/spinach/) is the opposite case. It has 558 mg in 100 g, and a cup of raw leaves weighs only 30 g. That cup has 167 mg. Cook it and the leaves shrink, so a cup of boiled spinach weighs 180 g and reaches 839 mg.
 
-## Foods we don't list that also have a lot
+## Dried fruit, greens and tomato paste
 
-The USDA database has other examples. Boiled beet greens have 909 mg in 100 g. Dried apricots have 1,162 mg, since drying takes out the water and leaves the minerals behind. Prunes have 732 mg. Tomato paste, which is concentrated tomato, has 1,014 mg in 100 g and about 162 mg in a tablespoon.
+The USDA database has other examples with a lot of potassium. Boiled beet greens have 909 mg in 100 g. Dried apricots have 1,162 mg, since drying takes out the water and leaves the minerals behind. Prunes have 732 mg. Tomato paste, which is concentrated tomato, has 1,014 mg in 100 g and about 162 mg in a tablespoon.
 
 Dried fruit also has far more sugar by weight than fresh fruit, for the same reason.
 

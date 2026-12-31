@@ -20,7 +20,7 @@ sources:
 ---
 There are three honest ways to answer, and each one gives a different winner. By weight, concentrated foods lead. By portion, it depends on how much of the food people eat. By calorie, lean foods come first.
 
-We ranked the 69 foods on this site with USDA numbers. Meat, fish, grains and beans are cooked, and nuts are raw.
+We ranked 69 common foods with USDA numbers. Meat, fish, grains and beans are cooked, and nuts are raw.
 
 ## In 100 grams
 
