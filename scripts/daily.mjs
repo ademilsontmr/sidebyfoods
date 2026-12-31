@@ -178,6 +178,8 @@ async function checkArticle(kind, d, md, S, bad, old) {
   const src = (head.sources ?? []).map((s) => s.url), quoted = new Set(d.proof?.map((p) => p.url));
   for (const u of src) if (!quoted.has(u)) bad.push(`sources: no proof comes from ${u}`);
   for (const u of quoted) if (!src.includes(u)) bad.push(`sources: ${u} is used but not listed`);
+  const law = src.filter((u) => /\/CFR-|ecfr\.gov/.test(u)).length, usda = src.filter((u) => u.includes('fdc.nal.usda.gov/food-details/')).length;
+  if (src.length > 5 && src.length - law - usda + Math.min(law, 1) + Math.min(usda, 1) > 5) bad.push('sources: the page shows at most 5. USDA records count as one line and sections of the federal code as another: use fewer other pages');
   const hosts = new Set(src.map((u) => new URL(u).hostname.split('.').slice(-2).join('.')));
   if (!d.proof?.some((p) => p.quote && official(p.url)) && hosts.size < 2) bad.push('sources: a page of the US government, or two different sites');
   for (const o of new Set(opinions(all.replace(/excellent source/gi, 'source')))) // the words of the law for 20% of a Daily Value

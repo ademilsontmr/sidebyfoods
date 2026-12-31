@@ -37,10 +37,10 @@ const faqSchema = { '@type': 'FAQPage', '@id': `https://sidebyfoods.com/compare/
   <p class="credit">Numbers: <a href={`https://fdc.nal.usda.gov/food-details/${a.fdc}/nutrients`} rel="noopener">{name(a)}</a> and <a href={`https://fdc.nal.usda.gov/food-details/${b.fdc}/nutrients`} rel="noopener">{name(b)}</a> in USDA FoodData Central. <a href="/methodology/">Where the data comes from</a></p>
   </div>
   <Reads foods={two} />
-</Base>
 <script>
 // Marks the part of the page being read.
 const links = [...document.querySelectorAll<HTMLAnchorElement>('.chips a')], parts = links.map((a) => document.querySelector<HTMLElement>(a.hash)!);
 const mark = () => { const at = parts.findLastIndex((x) => x.getBoundingClientRect().top < 180); links.forEach((a, i) => { if (i === at) { if (!a.hasAttribute('aria-current')) { a.setAttribute('aria-current', 'true'); const n = a.parentElement!; n.scrollTo({ left: a.offsetLeft - 16 }); } } else a.removeAttribute('aria-current'); }); };
 addEventListener('scroll', mark, { passive: true }); mark();
 </script>
+</Base>

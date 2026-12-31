@@ -90,7 +90,7 @@ One question that people ask about what is in food, answered completely: labels,
 - `math` has one step per line: `"15 + 4.4 = 19.4"`, `"1.92 * 2 = 3.84"`. Its numbers come from a quote, a USDA record, a food named in the text or a line above.
 - A guide needs at least one quote from the US government. A list of foods is a table with the portion and its weight, and says "these are" and never "the only" or "of all foods": new ones arrive every day. Never write how many foods the site has.
 
-Both articles use the same front matter as the ones on the site, without `date` (the robot writes it): `title` (up to 60 characters), `description` (90 to 155), `foods` (ids from the site, the first gives the drawing: choose one that no recent article has first), `types` for guides (such as `[/fruits/]`), `short` (2 to 4 lines that answer by themselves), `sources` (name and address, every one with a proof). At least two links to our pages, such as `[Lentils](/foods/lentils/)`.
+Both articles use the same front matter as the ones on the site, without `date` (the robot writes it): `title` (up to 60 characters), `description` (90 to 155), `foods` (ids from the site, the first gives the drawing: choose one that no recent article has first), `types` for guides (such as `[/fruits/]`), `short` (2 to 4 lines that answer by themselves), `sources` (name and address, every one with a proof). List here every page you quote, but **the page shows at most 5**: the site joins the USDA records and the sections of the federal code into one line each. So use at most 4 pages that are not USDA records or sections of the code (3 if you use both). At least two links to our pages, such as `[Lentils](/foods/lentils/)`.
 
 ## Job `fix`
 

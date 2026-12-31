@@ -1,26 +1,31 @@
 ---
 import Base from '../../layouts/Base.astro';
 import FoodGrid from '../../components/FoodGrid.astro';
-import { foods, GROUPS } from '../../lib/data.ts';
+import { foods, GROUPS, TYPES } from '../../lib/data.ts';
 import { listSchema } from '../../lib/schema.ts';
-import { name } from '../../lib/specs.ts';
+import { and, lead, low, name, nutrient, rowOf, show, type Food } from '../../lib/specs.ts';
 import { wordsOf } from '../../lib/words.ts';
 const words = Object.fromEntries(foods.map((c) => [c.id, wordsOf(c)]));
+type Top = ReturnType<typeof lead>;
+const who = (x: Top) => (x.who.length > 3 ? `${x.who.length} foods` : and(x.who.map(low)));
+const COLS: [string, (l: Food[]) => Top, (v: number) => string][] = (['protein', 'fiber', 'potassium', 'vitC'] as const).map((k) => [`Most ${nutrient(rowOf(k))}`, (l) => lead(l, k), (v) => show(rowOf(k), v)]);
+const rows = GROUPS.map((g) => ({ g, type: TYPES.find((t) => t.group === g)!, list: foods.filter((c) => c.group === g) })).map((r) => { const { list } = r; return { ...r, lo: lead(list, 'kcal', true), hi: lead(list, 'kcal') }; });
 const anchor = (g: string) => g.toLowerCase().replace(/\W+/g, '-');
 ---
 <Base title={`Nutrition Facts of ${foods.length} Common Foods`} description={`Calories, protein, carbs and fiber of ${foods.length} common foods, by type, from USDA data. Search for one or pick up to four to compare.`} page={{ '@type': 'CollectionPage', mainEntity: listSchema('All foods', GROUPS.flatMap((g) => foods.filter((c) => c.group === g)).map((c) => [name(c), `/foods/${c.id}/`])) }} crumbs={[['All foods', '/foods/']]}>
   <div class="wrap"><h1 style="margin-top:1rem">All the foods we compare</h1><p class="lead">{foods.length} everyday foods, with the calories in 100 g of each one, the way it is eaten.</p>
   <div class="find"><label for="find">Find a food</label><input type="search" id="find" data-words={JSON.stringify(words)} placeholder="Try apple, rice or salmon" autocomplete="off" spellcheck="false"><p id="none" role="status"></p></div>
   <nav class="jump" aria-label="On this page">{GROUPS.map((g) => <a href={`#${anchor(g)}`}>{g}</a>)}</nav>
-  {GROUPS.map((g) => <section class="block" id={anchor(g)}><h2>{g}</h2><FoodGrid foods={foods.filter((c) => c.group === g)} /></section>)}</div>
-</Base>
+  {rows.map(({ g, type, list, lo, hi }) => <section class="block" id={anchor(g)}><h2>{g}</h2><p class="about-type">{list.length} foods. In 100 g, calories run from {show(rowOf('kcal'), lo.best)} for {who(lo)} to {show(rowOf('kcal'), hi.best)} for {who(hi)}. <a href={type.path}>Compare {type.name.toLowerCase()}</a></p><FoodGrid foods={list} /></section>)}
+  <section class="block" id="numbers"><h2>Every type in numbers</h2><div class="scroll rules" tabindex="0" role="region" aria-label="Every type in numbers"><table style="min-width:46rem"><thead><tr><th scope="col">Type</th>{COLS.map(([h]) => <th scope="col">{h}</th>)}</tr></thead><tbody>{rows.map(({ g, type, list }) => <tr><th scope="row"><a href={type.path}>{g}</a></th>{COLS.map(([, get, say]) => { const x = get(list); return <td>{x.of && x.best ? <><b>{say(x.best)}</b><br />{who(x)}</> : '–'}</td>; })}</tr>)}</tbody></table></div><p class="credit">In 100 g, among the {foods.length} foods on this page. A dash means that no food of the type has any. <a href="/methodology/">Where the data comes from</a></p></section></div>
 <script>
 import { almost, match } from '../../lib/words.ts';
-const box = document.querySelector<HTMLInputElement>('#find')!, words = JSON.parse(box.dataset.words!) as Record<string, string>, none = document.getElementById('none')!, jump = document.querySelector<HTMLElement>('.jump')!;
+const box = document.querySelector<HTMLInputElement>('#find')!, words = JSON.parse(box.dataset.words!) as Record<string, string>, none = document.getElementById('none')!, jump = document.querySelector<HTMLElement>('.jump')!, numbers = document.getElementById('numbers')!;
 const run = () => {
   const q = box.value.trim(), exact = Object.values(words).some((w) => match(w, q) >= 0); let n = 0;
   document.querySelectorAll<HTMLElement>('.foods').forEach((g) => { let any = 0; g.querySelectorAll<HTMLElement>('.foodcard').forEach((c) => { const w = words[c.dataset.id!], ok = exact ? match(w, q) >= 0 : almost(w, q); c.hidden = !ok; any += +ok; }); g.toggleAttribute('data-all', q.length > 0); g.dispatchEvent(new Event('relist')); g.parentElement!.hidden = !any; n += any; });
-  jump.hidden = q.length > 0; none.textContent = !q.length ? '' : n ? (exact ? `${n} ${n === 1 ? 'food' : 'foods'} found` : `No exact match. Did you mean ${n === 1 ? 'this one' : 'one of these'}?`) : 'No food matches. Try a shorter name, such as rice or milk.';
+  jump.hidden = numbers.hidden = q.length > 0; none.textContent = !q.length ? '' : n ? (exact ? `${n} ${n === 1 ? 'food' : 'foods'} found` : `No exact match. Did you mean ${n === 1 ? 'this one' : 'one of these'}?`) : 'No food matches. Try a shorter name, such as rice or milk.';
 };
 box.addEventListener('input', run); addEventListener('pageshow', run);
 </script>
+</Base>

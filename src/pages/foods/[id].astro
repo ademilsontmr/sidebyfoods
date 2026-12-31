@@ -43,8 +43,8 @@ const places = all.flatMap((k) => { const l = kind.filter((x) => x.n[k] != null)
   <section class="block"><h2>Sources</h2><ul class="src"><li>Nutrients and portions: <a href={`https://fdc.nal.usda.gov/food-details/${c.fdc}/nutrients`} rel="noopener">USDA FoodData Central, record {c.fdc}</a>, "{c.usda}"</li><li>Daily Values: <a href="https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels" rel="noopener">FDA</a></li></ul></section>
   </div>
   <Reads foods={[c]} />
-</Base>
 <script>
 // Pairs with a written comparison open that page. The rest open the tool with both foods chosen.
 document.querySelector('.against')?.addEventListener('submit', (e) => { const p = (e.target as HTMLFormElement).querySelector('select')!.selectedOptions[0].dataset.page; if (p) { e.preventDefault(); location.href = p; } });
 </script>
+</Base>

@@ -146,7 +146,7 @@ footer h2{font:650 .95rem var(--head);letter-spacing:0;margin-bottom:.4rem}foote
 main:has(>.sec.tint:last-child)+footer{margin-top:0;border-top:0}@media(min-width:64rem){footer{padding-bottom:1.5rem}}
 @media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-group(root){animation-duration:.16s}a.card,.foodcard{transition:box-shadow .15s,border-color .15s,translate .15s}@media(hover:hover){a.card:hover,.foodcard:hover{translate:0 -2px}}}
 [hidden]{display:none!important}
-.crumbs a{display:inline-block;padding:.35rem 0}.crumbs{padding-top:.75rem}.src li{padding:.2rem 0}.src a{display:inline-block;padding:.15rem 0}
+.crumbs a{display:inline-block;padding:.35rem 0}.crumbs{padding-top:.75rem}.src li{padding:.2rem 0}.src a{display:inline-block;vertical-align:top;padding:.15rem 0}
 /* card lists that slide sideways on phones */
 @media(max-width:47.99rem){.rail{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:1rem;margin-inline:-1rem;padding:.25rem 1rem 1.25rem;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}.rail>*{flex:0 0 83%;scroll-snap-align:start}.rail>:only-child{flex-basis:100%}}
 /* articles on a phone: a short list, all in view, instead of tall cards to swipe */
@@ -275,3 +275,4 @@ main:has(>.sec.tint:last-child)+footer{margin-top:0;border-top:0}@media(min-widt
 /* On a laptop the picker of the home page fits whole: the drawings get lower, and the button stays in sight. */
 @media(min-width:48rem) and (max-height:54rem){.hero{padding-top:1.4rem}.duel{padding-block:1.1rem 1.2rem}.duel .face .ph{aspect-ratio:2/1}.duel .face .ph img{object-fit:contain}.duel .vs{top:23%}}
 @media(min-width:48rem) and (max-height:44rem){.hero{padding-top:.9rem}.hero .lead{margin:.3rem auto .8rem}.duel .face .ph{aspect-ratio:3/1}}
+.about-type{margin:-.25rem 0 1rem;max-width:46rem}
