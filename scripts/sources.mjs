@@ -10,6 +10,7 @@ const kept = new Map();
 export function open(url) {
   if (!kept.has(url)) kept.set(url, (async () => {
     if (!/^https:\/\//.test(url)) throw new Error('needs an https address');
+    if (/(^|\.)ecfr\.gov$/.test(new URL(url).hostname)) throw new Error('it does not open on GitHub; use the same section at govinfo.gov, see docs/daily.md');
     let r, error;
     for (const wait of [0, 3000]) { await new Promise((ok) => setTimeout(ok, wait)); try { r = await fetch(url, { headers: { 'user-agent': UA, accept: 'text/html,application/pdf,*/*' }, signal: AbortSignal.timeout(40000) }); if (r.ok) break; error = `answers ${r.status}`; } catch (e) { r = null; error = e.cause?.code ?? e.message; } }
     if (!r?.ok) throw new Error(error);
