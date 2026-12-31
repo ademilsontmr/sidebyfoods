@@ -101,6 +101,8 @@ export function tableHtml(foods: Food[], link = true): string {
   }).join('');
   return `<table class="cmp n${foods.length}"><thead><tr><th scope="col"><span class="sr">Nutrient</span></th>${head}</tr></thead>${body}</table>`;
 }
+/** Whether the weight of a usual serving is known. Until then a serving is written as 100 g and the pages do not mention it. */
+export const served = (c: Pick<Food, 'serving'>) => c.serving.g !== 100;
 /** The switch between 100 g and a serving. */
 export const perHtml = '<div class="per" role="group" aria-label="Amount shown"><button type="button" data-per="100" aria-pressed="true">Per 100 g</button><button type="button" data-per="serving" aria-pressed="false">Per serving</button></div>';
 

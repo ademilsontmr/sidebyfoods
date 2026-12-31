@@ -1,7 +1,8 @@
 ---
+import { SERVINGS } from '../lib/data.ts';
 import Base from '../layouts/Base.astro';
 ---
-<Base title="Where Our Nutrition Data Comes From" description="How SideByFoods uses USDA FoodData Central: which record we pick for each food, what 100 g and a serving mean, and what the numbers leave out." crumbs={[['Where the data comes from', '/methodology/']]}>
+<Base title="Where Our Nutrition Data Comes From" description="How SideByFoods uses USDA FoodData Central: which record we pick for each food, what 100 g means, and what the numbers leave out." crumbs={[['Where the data comes from', '/methodology/']]}>
   <div class="wrap prose">
   <h1 style="margin-top:1rem">Where the data comes from</h1>
   <h2>One public source</h2>
@@ -9,8 +10,8 @@ import Base from '../layouts/Base.astro';
   <p>Each food page names the exact record it uses and links to it, so you can check any number.</p>
   <h2>Which version of a food</h2>
   <p>One food can have dozens of records. We pick the plain version that people eat: fruit raw, rice and beans cooked, meat roasted or broiled, with no breading and no added salt when the USDA has such a record. The state is written under the name in every table.</p>
-  <h2>Per 100 grams and per serving</h2>
-  <p>100 grams, about 3.5 ounces, puts every food on the same scale. It also has a trap: nobody eats 100 grams of olive oil at once. That is why each table can switch to a serving, such as one medium apple or one tablespoon of oil. Portion weights are the ones in the same USDA record.</p>
+  <h2>Per 100 grams{SERVINGS && ' and per serving'}</h2>
+  <p>100 grams, about 3.5 ounces, puts every food on the same scale. It also has a trap: nobody eats 100 grams of olive oil at once. {SERVINGS ? 'That is why each table can switch to a serving, such as one medium apple or one tablespoon of oil. Portion weights are the ones in the same USDA record.' : 'Keep the usual amount of each food in mind when you read a table.'}</p>
   <h2>Water changes everything</h2>
   <p>A cooked grain of rice holds far more water than an almond. Two foods can look far apart in 100 grams mostly because one of them is wetter. The amount of water is in the first rows of each table.</p>
   <h2>Daily Values</h2>
@@ -22,7 +23,7 @@ import Base from '../layouts/Base.astro';
   <h2>Packaged foods</h2>
   <p>Bread, yogurt, cheese, tortillas and canned fish differ from brand to brand. Our numbers describe a typical product, so the label of the package in your hand wins.</p>
   <h2>Rounding</h2>
-  <p>We round to keep the tables readable. Amounts for a serving are worked out from the USDA number before rounding.</p>
+  <p>We round to keep the tables readable.{SERVINGS && ' Amounts for a serving are worked out from the USDA number before rounding.'}</p>
   <h2>Drawings</h2>
   <p>Each food has a drawing made for this site. It shows the food in general, not the sample that was measured, and its size says nothing about a serving.</p>
   </div>

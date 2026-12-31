@@ -1,8 +1,10 @@
 import raw from '../data/foods.json';
 import pairsRaw from '../data/pairs.json';
-import { GROUPS, name, type Food } from './specs.ts';
+import { GROUPS, name, served, type Food } from './specs.ts';
 export { GROUPS };
 export const foods = raw as unknown as Food[];
+/** Pages talk about servings only when every food has one. */
+export const SERVINGS = foods.every(served);
 export const byId = (id: string) => { const c = foods.find((x) => x.id === id); if (!c) throw new Error(`Unknown food: ${id}`); return c; };
 /** A comparison: two foods, and what the numbers do not say, such as how each one is measured. */
 export interface Pair { a: string; b: string; text: [string, string][]; }

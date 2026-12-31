@@ -1,9 +1,10 @@
 ---
+import { SERVINGS } from '../lib/data.ts';
 import { namesHtml, perHtml, tableHtml, type Food } from '../lib/specs.ts';
 const { foods } = Astro.props as { foods: Food[] };
 const many = foods.length > 1;
 ---
-<div class="cmpbox"><div class="tools"><Fragment set:html={perHtml} />{many && <label><input type="checkbox" role="switch" class="only"> Hide similarities</label>}{many && <span class="legend">Highest number</span>}</div>{many && <div class="names" aria-hidden="true" set:html={namesHtml(foods)} />}<div class="scroll" tabindex="0" role="region" aria-label="Nutrition table" set:html={tableHtml(foods, many)} /></div>
+<div class="cmpbox"><div class="tools">{SERVINGS && <Fragment set:html={perHtml} />}{many && <label><input type="checkbox" role="switch" class="only"> Hide similarities</label>}{many && <span class="legend">Highest number</span>}</div>{many && <div class="names" aria-hidden="true" set:html={namesHtml(foods)} />}<div class="scroll" tabindex="0" role="region" aria-label="Nutrition table" set:html={tableHtml(foods, many)} /></div>
 <script>
 import { follow } from '../lib/table.ts';
 import '../lib/per.ts';

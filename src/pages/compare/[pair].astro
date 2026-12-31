@@ -9,7 +9,7 @@ import Swap from '../../components/Swap.astro';
 import { byId, pairs, slug, title, unbroken } from '../../lib/data.ts';
 import { foodRef } from '../../lib/schema.ts';
 import { faq } from '../../lib/faq.ts';
-import { amount, daily, grams, highest, low, more, name, nutrient, rowOf, show, text, versus } from '../../lib/specs.ts';
+import { served, amount, daily, grams, highest, low, more, name, nutrient, rowOf, show, text, versus } from '../../lib/specs.ts';
 export const getStaticPaths = () => pairs.map((p) => ({ params: { pair: slug(p) }, props: { p } }));
 const { p } = Astro.props;
 const a = byId(p.a), b = byId(p.b), two = [a, b], t = title(p), kc = rowOf('kcal');
@@ -26,7 +26,7 @@ const faqSchema = { '@type': 'FAQPage', '@id': `https://sidebyfoods.com/compare/
   <div class="wrap">
   <h1 style="margin-top:1rem" set:html={unbroken(t)} /><p class="lead">{summary}</p>
   <Share title={t} />
-  <div class="board"><div class="versus">{two.map((c) => <div class="card"><Photo food={c} eager /><h2><a href={`/foods/${c.id}/`}>{name(c)}</a></h2><small>{c.state}</small><p class="price">{text(kc, c)} calories</p><small>in 100 g</small><small>{c.serving.label}, {grams(c.serving.g)}: {text(kc, c, 'serving')} calories</small><Swap food={c} keep={[c === a ? b : a]} first={a.id} label={`Change ${low(c)} for another food`} /></div>)}<span class="vs" aria-hidden="true">VS</span></div><div class="third"><span aria-hidden="true">+</span><Swap keep={two} label="Add a third food to this comparison" /></div></div>
+  <div class="board"><div class="versus">{two.map((c) => <div class="card"><Photo food={c} eager /><h2><a href={`/foods/${c.id}/`}>{name(c)}</a></h2><small>{c.state}</small><p class="price">{text(kc, c)} calories</p><small>in 100 g</small>{served(c) && <small>{c.serving.label}, {grams(c.serving.g)}: {text(kc, c, 'serving')} calories</small>}<Swap food={c} keep={[c === a ? b : a]} first={a.id} label={`Change ${low(c)} for another food`} /></div>)}<span class="vs" aria-hidden="true">VS</span></div><div class="third"><span aria-hidden="true">+</span><Swap keep={two} label="Add a third food to this comparison" /></div></div>
   <nav class="chips" aria-label="On this page"><a class="chip" href="#differences">Differences</a><a class="chip" href="#numbers">Key numbers</a><a class="chip" href="#facts">All nutrients</a><a class="chip" href="#faq">Questions</a></nav>
   <section class="block" id="differences"><h2>What sets them apart</h2><p class="sub">The largest differences in 100 g, measured against the Daily Values.</p><div class="picks plus">{two.map((c, i) => <div class="card"><h3>More in {low(c)}</h3>{sets[i].length ? <ul>{sets[i].map((m) => <li>{m.r.label}: {show(m.r, m.a)}, against {show(m.r, m.b)}</li>)}</ul> : <p>No nutrient with a gap large enough to list.</p>}</div>)}</div></section>
   <section class="block" id="numbers"><h2>Key numbers in 100 g</h2><div class="bars">{bars.map((r) => <div><h3>{r.label}</h3>{r.items.map((i) => <div class={`bar${i.w ? ' w' : ''}`}><span>{i.n}</span><span><i style={`width:${i.pct}%`}></i></span><b>{i.t}</b></div>)}</div>)}</div></section>

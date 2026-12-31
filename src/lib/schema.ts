@@ -11,7 +11,7 @@ export function foodSchema(c: Food, description: string) {
   const of = (key: string, unit: string) => { const v = amount(c, key, 'serving'); return v == null ? undefined : `${num(v)} ${unit}`; };
   return {
     '@type': 'MenuItem', '@id': `${foodUrl(c)}#food`, url: foodUrl(c), name: name(c), description, image: imageUrl(c),
-    nutrition: { '@type': 'NutritionInformation', servingSize: `${c.serving.label} (${grams(c.serving.g)})`, calories: `${Math.round(amount(c, 'kcal', 'serving')!)} calories`, proteinContent: of('protein', 'g'), carbohydrateContent: of('carbs', 'g'), fiberContent: of('fiber', 'g'), sugarContent: of('sugar', 'g'), fatContent: of('fat', 'g'), saturatedFatContent: of('sat', 'g'), cholesterolContent: of('chol', 'mg'), sodiumContent: of('sodium', 'mg') },
+    nutrition: { '@type': 'NutritionInformation', servingSize: c.serving.g === 100 ? '100 g' : `${c.serving.label} (${grams(c.serving.g)})`, calories: `${Math.round(amount(c, 'kcal', 'serving')!)} calories`, proteinContent: of('protein', 'g'), carbohydrateContent: of('carbs', 'g'), fiberContent: of('fiber', 'g'), sugarContent: of('sugar', 'g'), fatContent: of('fat', 'g'), saturatedFatContent: of('sat', 'g'), cholesterolContent: of('chol', 'mg'), sodiumContent: of('sodium', 'mg') },
     mainEntityOfPage: { '@id': `${foodUrl(c)}#webpage` },
   };
 }

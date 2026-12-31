@@ -3,13 +3,13 @@ import Base from '../../layouts/Base.astro';
 import Share from '../../components/Share.astro';
 import PairCard from '../../components/PairCard.astro';
 import PickFood from '../../components/PickFood.astro';
-import { foods, GROUPS, pairs, byId, slug } from '../../lib/data.ts';
+import { SERVINGS, foods, GROUPS, pairs, byId, slug } from '../../lib/data.ts';
 import { counts, FILTERS, SORTS } from '../../lib/find.ts';
 import { name, namesHtml, perHtml, photoHtml, tableHtml } from '../../lib/specs.ts';
 // The two foods shown before any choice are already in the page, so nothing moves when the script starts.
 const two = [byId(pairs[0].a), byId(pairs[0].b)], both = pairs.find((p) => two.every((c) => [p.a, p.b].includes(c.id)))!;
 ---
-<Base title="Food Comparison Tool: Compare Up to 4 Foods" description="Choose up to four foods and compare calories, protein, carbs, fiber, sugar, fat, vitamins and minerals in one table, per 100 g or per serving." crumbs={[['Compare', '/compare/']]}>
+<Base title="Food Comparison Tool: Compare Up to 4 Foods" description={`Choose up to four foods and compare calories, protein, carbs, fiber, sugar, fat, vitamins and minerals in one table, per 100 g${SERVINGS ? ' or per serving' : ''}.`} crumbs={[['Compare', '/compare/']]}>
   <div class="wrap"><h1 style="margin-top:1rem">Compare up to four foods</h1>
   <form class="slots" id="tool" data-pairs={JSON.stringify(pairs.map(slug))}>{[0, 1, 2, 3].map((i) => <div class={`slot${two[i] ? '' : ' empty'}`}><button type="button" class="x" aria-label={`Remove food ${i + 1}`}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="face">{two[i] ? <Fragment set:html={photoHtml(two[i], true)} /> : <div class="plus"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div>}</div><label for={`s${i}`}>Food {i + 1}</label><select id={`s${i}`} data-pick><option value="">Add a food</option>{GROUPS.map((m) => <optgroup label={m}>{foods.filter((c) => c.group === m).map((c) => <option value={c.id} selected={c.id === two[i]?.id}>{name(c)}</option>)}</optgroup>)}</select></div>)}</form>
   <PickFood />
@@ -18,7 +18,7 @@ const two = [byId(pairs[0].a), byId(pairs[0].b)], both = pairs.find((p) => two.e
   <div class="found" hidden><div class="tools"><p role="status"></p><div><label for="f-sort">Sort by</label><select id="f-sort">{SORTS.map(([v, l]) => <option value={v}>{l}</option>)}</select><button type="button" class="clear">Clear filters</button></div></div><ul></ul><p class="credit">Filters read the amount in 100 g of each food.</p></div></section>
   <p id="full"><a href={`/compare/${slug(both)}/`}>Read the full {name(byId(both.a))} vs {name(byId(both.b))} comparison</a></p>
   <div id="send"><Share title="Compare foods side by side" /></div>
-  <div class="cmpbox" id="result"><div class="tools"><Fragment set:html={perHtml} /><label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Highest number</span></div><div class="names" aria-hidden="true" set:html={namesHtml(two)} /><div class="scroll" tabindex="0" role="region" aria-label="Nutrition table" set:html={tableHtml(two)} /></div>
+  <div class="cmpbox" id="result"><div class="tools">{SERVINGS && <Fragment set:html={perHtml} />}<label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Highest number</span></div><div class="names" aria-hidden="true" set:html={namesHtml(two)} /><div class="scroll" tabindex="0" role="region" aria-label="Nutrition table" set:html={tableHtml(two)} /></div>
   <script is:inline>
   // With foods in the address, the places take their final size before the page is drawn. On a phone the table comes right after them, and the filters go below it.
   {
