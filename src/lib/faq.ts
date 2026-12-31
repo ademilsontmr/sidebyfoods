@@ -13,8 +13,12 @@ export function faq(a: Food, b: Food): [string, string][] {
   if (c && c.hv >= 1 && !(s && s.hv >= 1)) out.push([`Which has more carbohydrate, ${low(a)} or ${low(b)}?`, c.even ? `They match, with ${c.h} in 100 g.` : `${name(c.hi)}, with ${c.h} in 100 g, against ${c.l}.`]);
   const f = by('fiber');
   if (f && f.hv >= 0.5) out.push([`Which has more fiber, ${low(a)} or ${low(b)}?`, f.even ? `Neither. Both have ${f.h} in 100 g.` : `${name(f.hi)}: ${f.h} in 100 g, against ${f.l} in ${low(f.lo)}. The Daily Value is 28 g.`]);
-  const t = by('fat');
-  if (t && t.hv >= 2) out.push([`Which has more fat, ${low(a)} or ${low(b)}?`, `${t.even ? `They match, with ${t.h} in 100 g.` : `${name(t.hi)}, with ${t.h} in 100 g. ${name(t.lo)} ${has(t.lo)} ${t.l}.`}${a.n.sat != null && b.n.sat != null ? ` Of that, ${show(rowOf('sat'), t.hi.n.sat!)} and ${show(rowOf('sat'), t.lo.n.sat!)} are saturated.` : ''}`]);
+  // Fats and oils have little else to ask about, so the kind of fat and its vitamin get their own questions.
+  const t = by('fat'), oily = !!t && t.lv >= 50 && [a, b].every((x) => x.group === 'Fats and oils');
+  if (t && t.hv >= 2) out.push([`Which has more fat, ${low(a)} or ${low(b)}?`, `${t.even ? `They match, with ${t.h} in 100 g.` : `${name(t.hi)}, with ${t.h} in 100 g. ${name(t.lo)} ${has(t.lo)} ${t.l}.`}${!oily && a.n.sat != null && b.n.sat != null ? ` Of that, ${show(rowOf('sat'), t.hi.n.sat!)} and ${show(rowOf('sat'), t.lo.n.sat!)} are saturated.` : ''}`]);
+  const sat = by('sat'), e = by('vitE');
+  if (oily && sat) out.push([`Which has more saturated fat, ${low(a)} or ${low(b)}?`, sat.even ? `They match, with ${sat.h} in 100 g.` : `${name(sat.hi)}, with ${sat.h} in 100 g. ${name(sat.lo)} ${has(sat.lo)} ${sat.l}. The Daily Value is 20 g.`]);
+  if (oily && e) out.push([`Which has more vitamin E, ${low(a)} or ${low(b)}?`, e.even ? `They match, with ${e.h} in 100 g.` : `${name(e.hi)}, with ${e.h} in 100 g, against ${e.l}. The Daily Value is 15 mg.`]);
   const h = by('chol');
   if (h && h.hv >= 20) out.push([`Which has more cholesterol, ${low(a)} or ${low(b)}?`, h.even ? `They match, with ${h.h} in 100 g.` : `${name(h.hi)}, with ${h.h} in 100 g. ${name(h.lo)} ${has(h.lo)} ${h.lv ? h.l : 'none'}. The Daily Value is 300 mg.`]);
   const k = by('potassium');

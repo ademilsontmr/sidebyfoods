@@ -11,7 +11,7 @@ import Base from '../layouts/Base.astro';
   <h2>Which version of a food</h2>
   <p>One food can have dozens of records. We pick the plain version that people eat: fruit raw, rice and beans cooked, meat roasted or broiled, with no breading and no added salt when the USDA has such a record. The state is written under the name in every table.</p>
   <h2>Per 100 grams{SERVINGS && ' and per serving'}</h2>
-  <p>100 grams, about 3.5 ounces, puts every food on the same scale. It also has a trap: nobody eats 100 grams of olive oil at once. {SERVINGS ? 'That is why each table can switch to a serving, such as one medium apple or one tablespoon of oil. Portion weights are the ones in the same USDA record.' : 'Keep the usual amount of each food in mind when you read a table.'}</p>
+  <p>100 grams, about 3.5 ounces, puts every food on the same scale. It also has a trap: nobody eats 100 grams of olive oil at once. {SERVINGS ? 'That is why each table can switch to a serving, such as one medium apple or one tablespoon of oil. Portion weights are the ones in the same USDA record. When a record lists none, as with our Greek yogurt, the page stays at 100 g.' : 'Keep the usual amount of each food in mind when you read a table.'}</p>
   <h2>Water changes everything</h2>
   <p>A cooked grain of rice holds far more water than an almond. Two foods can look far apart in 100 grams mostly because one of them is wetter. The amount of water is in the first rows of each table.</p>
   <h2>Daily Values</h2>

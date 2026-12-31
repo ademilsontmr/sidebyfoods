@@ -86,7 +86,7 @@ export const namesHtml = (foods: Food[]) => `<div class="row"><div class="cols c
 
 /** Every cell carries both amounts, and the switch above the table shows one of them. */
 export function tableHtml(foods: Food[], link = true): string {
-  const head = foods.map((c, i) => `<th scope="col" class="c${i}">${foods.length > 1 ? photoHtml(c) : ''}${link ? `<a href="/foods/${c.id}/">${esc(name(c))}</a>` : esc(name(c))}<small>${esc(c.state)}</small><small class="s">${esc(c.serving.label)}, ${grams(c.serving.g)}</small><small class="g">100 g</small></th>`).join('');
+  const head = foods.map((c, i) => `<th scope="col" class="c${i}">${foods.length > 1 ? photoHtml(c) : ''}${link ? `<a href="/foods/${c.id}/">${esc(name(c))}</a>` : esc(name(c))}<small>${esc(c.state)}</small><small class="s">${served(c) ? `${esc(c.serving.label)}, ${grams(c.serving.g)}` : '100 g, no portion listed'}</small><small class="g">100 g</small></th>`).join('');
   const body = SECTIONS.map((s) => {
     const rows = s.rows.map((r) => {
       const t = foods.map((c) => text(r, c)); if (t.every((x) => x == null)) return '';
@@ -101,7 +101,7 @@ export function tableHtml(foods: Food[], link = true): string {
   }).join('');
   return `<table class="cmp n${foods.length}"><thead><tr><th scope="col"><span class="sr">Nutrient</span></th>${head}</tr></thead>${body}</table>`;
 }
-/** Whether the weight of a usual serving is known. Until then a serving is written as 100 g and the pages do not mention it. */
+/** Whether the USDA record lists the weight of a portion. Without one the serving is written as 100 g. */
 export const served = (c: Pick<Food, 'serving'>) => c.serving.g !== 100;
 /** The switch between 100 g and a serving. */
 export const perHtml = '<div class="per" role="group" aria-label="Amount shown"><button type="button" data-per="100" aria-pressed="true">Per 100 g</button><button type="button" data-per="serving" aria-pressed="false">Per serving</button></div>';

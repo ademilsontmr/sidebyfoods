@@ -9,7 +9,7 @@
    ],
    [
     "Size and ripeness",
-    "A medium banana without its peel and a medium apple do not weigh the same. Ripeness matters more for the banana: its starch becomes sugar as the peel gets spots, with the total carbohydrate nearly unchanged."
+    "A medium banana without its peel and a medium apple do not weigh the same. Switch the table to a serving to see one fruit against the other. Ripeness matters more for the banana: its starch becomes sugar as the peel gets spots, with the total carbohydrate nearly unchanged."
    ]
   ]
  },
@@ -56,6 +56,48 @@
   ]
  },
  {
+  "a": "butter",
+  "b": "margarine",
+  "text": [
+   [
+    "Animal fat against vegetable oil",
+    "Butter is churned cream. Margarine is vegetable oil made solid. Both are about four fifths fat, so the calories hardly differ. The kind of fat does: butter has more that is saturated, and it has cholesterol, which plants do not make."
+   ],
+   [
+    "Check the year and the tub",
+    "This margarine record describes a stick made with partially hydrogenated soybean oil, the source of artificial trans fat. The FDA has since removed that ingredient from the US food supply, so sticks sold now use other oils and their label can differ from this table. Soft tub spreads hold more water and have fewer calories."
+   ]
+  ]
+ },
+ {
+  "a": "almonds",
+  "b": "walnuts",
+  "text": [
+   [
+    "Different fat inside",
+    "The two are close in calories, and most of them come from fat in both. In almonds the fat is mostly monounsaturated, like olive oil. In walnuts it is mostly polyunsaturated and includes ALA, a plant form of omega-3."
+   ],
+   [
+    "Protein, fiber and vitamin E",
+    "Almonds have more of all three, along with more calcium. Walnuts are the fattier of the two. Both were measured raw and without salt. Roasting changes little apart from water, though oil and salt are often added to roasted nuts."
+   ]
+  ]
+ },
+ {
+  "a": "whole-milk",
+  "b": "skim-milk",
+  "text": [
+   [
+    "What skimming removes",
+    "The machine that skims milk spins out the cream. Fat leaves, and with it a good share of the calories, the cholesterol and the vitamins that dissolve in fat. Protein, calcium and lactose stay in the liquid."
+   ],
+   [
+    "Vitamins put back",
+    "Since vitamin A goes out with the cream, US rules require it to be added back to skim milk. Vitamin D is added to nearly all milk on sale. Reduced-fat milks, 2% and 1%, sit between these two columns."
+   ]
+  ]
+ },
+ {
   "a": "plain-yogurt",
   "b": "greek-yogurt",
   "text": [
@@ -66,6 +108,20 @@
    [
     "Compare the same fat level",
     "Both columns here are made from whole milk. On the shelf, one cup may be nonfat and the next full fat, and that can matter more than the straining. Fruit flavors add sugar to either one, listed as added sugars on the label."
+   ]
+  ]
+ },
+ {
+  "a": "salmon",
+  "b": "tuna",
+  "text": [
+   [
+    "Oily fish and lean fish",
+    "Farmed salmon stores fat in its flesh, and light canned tuna has hardly any. That one difference decides the calories. The fat of the salmon is also what carries most of its vitamin D and omega-3."
+   ],
+   [
+    "Fresh against canned",
+    "This tuna is packed in water, and the salt comes from the can. Tuna packed in oil has more fat and calories. Light tuna is mainly skipjack. White tuna is albacore, a larger fish, and the FDA lists it with more mercury than light tuna."
    ]
   ]
  },
@@ -126,6 +182,62 @@
   ]
  },
  {
+  "a": "white-bread",
+  "b": "whole-wheat-bread",
+  "text": [
+   [
+    "What the whole grain keeps",
+    "White flour is the center of the wheat grain. Whole wheat flour also has the bran and the germ, which is where the fiber, magnesium and zinc are. Whole wheat bread has more protein too."
+   ],
+   [
+    "Brown does not mean whole",
+    "Color can come from molasses or malt. The first ingredient tells: \"whole wheat flour\" is the whole grain, while \"wheat flour\" or \"enriched flour\" is white flour. White bread is enriched with iron and B vitamins, including folic acid, and that lifts those rows. Sodium depends on the recipe of each brand."
+   ]
+  ]
+ },
+ {
+  "a": "corn-tortilla",
+  "b": "flour-tortilla",
+  "text": [
+   [
+    "Two doughs",
+    "Corn tortillas are corn, water and lime. Flour tortillas are wheat flour with fat and salt worked in, which keeps them soft and lets them stretch. Fat and sodium in the table follow from the recipe."
+   ],
+   [
+    "Lime and size",
+    "Corn for tortillas is cooked with calcium hydroxide, a food-grade lime, and some of that calcium stays. Size changes the count per piece: a burrito-size flour tortilla weighs several times as much as a small corn one. Corn has no gluten, and wheat does."
+   ]
+  ]
+ },
+ {
+  "a": "olive-oil",
+  "b": "coconut-oil",
+  "text": [
+   [
+    "Equal calories, opposite fats",
+    "Both are pure fat, so 100 g or one tablespoon of either has practically the same calories. Olive oil is mostly monounsaturated. Coconut oil is mostly saturated, more so than butter, although it comes from a plant."
+   ],
+   [
+    "Liquid and solid",
+    "Saturated fat packs tightly, and that is why coconut oil is solid in a cool kitchen and olive oil is not. Olive oil has vitamins E and K. Coconut oil has almost none of any vitamin. Neither has cholesterol."
+   ]
+  ]
+ },
+ {
+  "a": "cheddar-cheese",
+  "b": "mozzarella-cheese",
+  "text": [
+   [
+    "Water makes the gap",
+    "Cheddar is pressed and aged, so it loses water for months. Mozzarella is sold young and moist. With less water, 100 g of cheddar holds more fat, protein, calcium and calories."
+   ],
+   [
+    "Salt and lactose",
+    "Salt is part of how cheddar ages, so it has more sodium. Both have next to no lactose, because it goes out with the whey or is eaten by the cultures. A slice is a more useful amount than 100 g, and slices vary from brand to brand."
+   ]
+  ]
+ },
+ {
   "a": "chicken-breast",
   "b": "turkey-breast",
   "text": [
@@ -150,6 +262,34 @@
    [
     "What stays the same",
     "Protein, iron, zinc and vitamin B12 belong to the lean part, so both patties have about the same. The leaner one has a little more water and mineral in each bite. Draining the pan or blotting the meat takes out more fat from either."
+   ]
+  ]
+ },
+ {
+  "a": "almonds",
+  "b": "cashews",
+  "text": [
+   [
+    "More fiber, or more iron",
+    "Almonds have far more fiber, vitamin E and calcium. Cashews have more iron and zinc, and more starch, which gives them their soft bite. Calories are close."
+   ],
+   [
+    "Raw is not quite raw",
+    "Cashews sold as raw were steamed to remove a caustic oil in the shell. Almonds grown in the US are pasteurized. The table compares both without salt or added oil, which many roasted mixes have."
+   ]
+  ]
+ },
+ {
+  "a": "peanuts",
+  "b": "almonds",
+  "text": [
+   [
+    "A bean and a seed",
+    "Peanuts grow underground and are legumes, like lentils. Almonds are the seed of a fruit related to the peach. In the kitchen, both are nuts, and their calories nearly match."
+   ],
+   [
+    "Where they part",
+    "Peanuts have more protein, folate and niacin. Almonds have more fiber, calcium and vitamin E. For anyone with an allergy, the two are separate matters: a peanut allergy is not a tree nut allergy, though some people have both. A doctor can sort that out."
    ]
   ]
  },
@@ -318,6 +458,20 @@
    [
     "Calcium comes from the recipe",
     "The high calcium of this tofu comes from calcium sulfate, used to set it. Other tofu can have far less. Chicken has vitamin B12, which tofu lacks unless it is added. Tofu soaks up marinades and frying oil, so the cooked dish can move away from this column."
+   ]
+  ]
+ },
+ {
+  "a": "butter",
+  "b": "olive-oil",
+  "text": [
+   [
+    "Water in one, none in the other",
+    "Butter is about 80% fat, with water and a little milk protein. Olive oil is all fat, so it has more calories spoon for spoon. The mix of fats runs the other way: butter is mostly saturated and olive oil mostly monounsaturated."
+   ],
+   [
+    "What comes along",
+    "Butter has vitamin A and cholesterol. Olive oil has vitamins E and K and no cholesterol. This butter is salted. Unsalted butter differs in the sodium row and almost nowhere else."
    ]
   ]
  },

@@ -266,3 +266,7 @@ main:has(>.sec.tint:last-child)+footer{margin-top:0;border-top:0}@media(min-widt
 }
 @media(prefers-reduced-motion:no-preference) and (hover:hover){.card:hover .art img,.versus .art:hover img,.duel .art:hover img,.food-top .art:hover img{transform:translateY(-3%) rotate(-2deg) scale(1.03)}}
 @keyframes serve{from{transform:translateY(9%) scale(.86);opacity:0}}
+
+/* The portions of a food: names in a column that stays put, and numbers that never break. */
+#portions table{table-layout:auto;min-width:34rem}#portions th,#portions td{white-space:nowrap}
+@media(max-width:47.99rem){#portions th:first-child{position:sticky;left:0;z-index:1;white-space:normal;min-width:8rem}}
