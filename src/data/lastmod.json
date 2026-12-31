@@ -1,1 +1,386 @@
-{}
+{
+ "/about/": {
+  "hash": "707632cb7211",
+  "date": "2026-12-31"
+ },
+ "/advertising-disclosure/": {
+  "hash": "a12587f3ca7c",
+  "date": "2026-12-31"
+ },
+ "/beans-and-nuts/": {
+  "hash": "0fff8582ca27",
+  "date": "2026-12-31"
+ },
+ "/compare/apple-vs-banana/": {
+  "hash": "719b1e6b328e",
+  "date": "2026-12-31"
+ },
+ "/compare/apple-vs-orange/": {
+  "hash": "97019192ac50",
+  "date": "2026-12-31"
+ },
+ "/compare/apple-vs-pear/": {
+  "hash": "885965f7e10f",
+  "date": "2026-12-31"
+ },
+ "/compare/avocado-vs-banana/": {
+  "hash": "519a5c477b19",
+  "date": "2026-12-31"
+ },
+ "/compare/black-beans-vs-chickpeas/": {
+  "hash": "50a3f61afcb4",
+  "date": "2026-12-31"
+ },
+ "/compare/broccoli-vs-cauliflower/": {
+  "hash": "e661862c1c2e",
+  "date": "2026-12-31"
+ },
+ "/compare/chicken-breast-vs-chicken-thigh/": {
+  "hash": "1e53707a2618",
+  "date": "2026-12-31"
+ },
+ "/compare/chicken-breast-vs-turkey-breast/": {
+  "hash": "23debe9efe6c",
+  "date": "2026-12-31"
+ },
+ "/compare/cod-vs-tilapia/": {
+  "hash": "eb2be03a4041",
+  "date": "2026-12-31"
+ },
+ "/compare/cucumber-vs-zucchini/": {
+  "hash": "c3a8d51b8eb3",
+  "date": "2026-12-31"
+ },
+ "/compare/ground-beef-vs-lean-ground-beef/": {
+  "hash": "cab1e4202837",
+  "date": "2026-12-31"
+ },
+ "/compare/": {
+  "hash": "5afb35d83713",
+  "date": "2026-12-31"
+ },
+ "/compare/kiwi-vs-orange/": {
+  "hash": "b2b696132a38",
+  "date": "2026-12-31"
+ },
+ "/compare/lentils-vs-black-beans/": {
+  "hash": "5a0b7b9bf5a8",
+  "date": "2026-12-31"
+ },
+ "/compare/oatmeal-vs-quinoa/": {
+  "hash": "7016590d1052",
+  "date": "2026-12-31"
+ },
+ "/compare/pasta-vs-white-rice/": {
+  "hash": "8136f45a7b38",
+  "date": "2026-12-31"
+ },
+ "/compare/pasta-vs-whole-wheat-pasta/": {
+  "hash": "fb387416d784",
+  "date": "2026-12-31"
+ },
+ "/compare/plain-yogurt-vs-greek-yogurt/": {
+  "hash": "9ca925397689",
+  "date": "2026-12-31"
+ },
+ "/compare/potato-vs-sweet-potato/": {
+  "hash": "3dd51c4bc5dc",
+  "date": "2026-12-31"
+ },
+ "/compare/quinoa-vs-brown-rice/": {
+  "hash": "16d62b418f45",
+  "date": "2026-12-31"
+ },
+ "/compare/romaine-lettuce-vs-iceberg-lettuce/": {
+  "hash": "0eb69fc961f0",
+  "date": "2026-12-31"
+ },
+ "/compare/salmon-vs-chicken-breast/": {
+  "hash": "19a3249bbe18",
+  "date": "2026-12-31"
+ },
+ "/compare/shrimp-vs-salmon/": {
+  "hash": "655df0b20abd",
+  "date": "2026-12-31"
+ },
+ "/compare/spinach-vs-kale/": {
+  "hash": "e512dbb4bae4",
+  "date": "2026-12-31"
+ },
+ "/compare/strawberries-vs-blueberries/": {
+  "hash": "00cc08275628",
+  "date": "2026-12-31"
+ },
+ "/compare/tofu-vs-chicken-breast/": {
+  "hash": "c6035e474420",
+  "date": "2026-12-31"
+ },
+ "/compare/white-rice-vs-brown-rice/": {
+  "hash": "e5e49fc86f21",
+  "date": "2026-12-31"
+ },
+ "/contact/": {
+  "hash": "10ab467b3dbb",
+  "date": "2026-12-31"
+ },
+ "/dairy-and-eggs/": {
+  "hash": "9e89c007b76a",
+  "date": "2026-12-31"
+ },
+ "/disclaimer/": {
+  "hash": "a9048dc3d810",
+  "date": "2026-12-31"
+ },
+ "/fats-and-oils/": {
+  "hash": "a0bf9d7a843e",
+  "date": "2026-12-31"
+ },
+ "/foods/apple/": {
+  "hash": "bd6c9846ed28",
+  "date": "2026-12-31"
+ },
+ "/foods/avocado/": {
+  "hash": "573fef54e793",
+  "date": "2026-12-31"
+ },
+ "/foods/bacon/": {
+  "hash": "5f9cd2f05c25",
+  "date": "2026-12-31"
+ },
+ "/foods/banana/": {
+  "hash": "d8de0ca1ba87",
+  "date": "2026-12-31"
+ },
+ "/foods/black-beans/": {
+  "hash": "5406b514d47b",
+  "date": "2026-12-31"
+ },
+ "/foods/blueberries/": {
+  "hash": "437639a87ee8",
+  "date": "2026-12-31"
+ },
+ "/foods/broccoli/": {
+  "hash": "733d59252065",
+  "date": "2026-12-31"
+ },
+ "/foods/brown-rice/": {
+  "hash": "2bac217d8ca6",
+  "date": "2026-12-31"
+ },
+ "/foods/carrot/": {
+  "hash": "ec6c3c9f376c",
+  "date": "2026-12-31"
+ },
+ "/foods/cauliflower/": {
+  "hash": "6c3c30b3409b",
+  "date": "2026-12-31"
+ },
+ "/foods/chicken-breast/": {
+  "hash": "734154905913",
+  "date": "2026-12-31"
+ },
+ "/foods/chicken-thigh/": {
+  "hash": "5770e40d270a",
+  "date": "2026-12-31"
+ },
+ "/foods/chickpeas/": {
+  "hash": "c24303113ac6",
+  "date": "2026-12-31"
+ },
+ "/foods/cod/": {
+  "hash": "a56cabb32087",
+  "date": "2026-12-31"
+ },
+ "/foods/cucumber/": {
+  "hash": "ebdffb839c12",
+  "date": "2026-12-31"
+ },
+ "/foods/egg/": {
+  "hash": "59fe776c267a",
+  "date": "2026-12-31"
+ },
+ "/foods/grapes/": {
+  "hash": "be28c01198c6",
+  "date": "2026-12-31"
+ },
+ "/foods/greek-yogurt/": {
+  "hash": "66f543921893",
+  "date": "2026-12-31"
+ },
+ "/foods/ground-beef/": {
+  "hash": "a4eb916a4ac9",
+  "date": "2026-12-31"
+ },
+ "/foods/iceberg-lettuce/": {
+  "hash": "4849e44b38d1",
+  "date": "2026-12-31"
+ },
+ "/foods/": {
+  "hash": "68cdee0b78f4",
+  "date": "2026-12-31"
+ },
+ "/foods/kale/": {
+  "hash": "99c68d7c3759",
+  "date": "2026-12-31"
+ },
+ "/foods/kiwi/": {
+  "hash": "e7c27faeb537",
+  "date": "2026-12-31"
+ },
+ "/foods/lean-ground-beef/": {
+  "hash": "f8b40ab1e3e5",
+  "date": "2026-12-31"
+ },
+ "/foods/lentils/": {
+  "hash": "6db181e08179",
+  "date": "2026-12-31"
+ },
+ "/foods/mango/": {
+  "hash": "2b54234cf159",
+  "date": "2026-12-31"
+ },
+ "/foods/margarine/": {
+  "hash": "e1bd5d6aa3ac",
+  "date": "2026-12-31"
+ },
+ "/foods/mozzarella-cheese/": {
+  "hash": "cf2c89a9c654",
+  "date": "2026-12-31"
+ },
+ "/foods/oatmeal/": {
+  "hash": "d9bd58b67ed5",
+  "date": "2026-12-31"
+ },
+ "/foods/olive-oil/": {
+  "hash": "60b0af87fab5",
+  "date": "2026-12-31"
+ },
+ "/foods/onion/": {
+  "hash": "6a16854cd94c",
+  "date": "2026-12-31"
+ },
+ "/foods/orange/": {
+  "hash": "b718be2578a7",
+  "date": "2026-12-31"
+ },
+ "/foods/pasta/": {
+  "hash": "678836c7ebbf",
+  "date": "2026-12-31"
+ },
+ "/foods/peach/": {
+  "hash": "e44d44083361",
+  "date": "2026-12-31"
+ },
+ "/foods/pear/": {
+  "hash": "edf63c0fb104",
+  "date": "2026-12-31"
+ },
+ "/foods/pineapple/": {
+  "hash": "94905a3f2d87",
+  "date": "2026-12-31"
+ },
+ "/foods/plain-yogurt/": {
+  "hash": "bf1f0cd8188e",
+  "date": "2026-12-31"
+ },
+ "/foods/potato/": {
+  "hash": "0356a90fab57",
+  "date": "2026-12-31"
+ },
+ "/foods/quinoa/": {
+  "hash": "dbc0bb6f6fab",
+  "date": "2026-12-31"
+ },
+ "/foods/red-bell-pepper/": {
+  "hash": "a499d88a71b4",
+  "date": "2026-12-31"
+ },
+ "/foods/romaine-lettuce/": {
+  "hash": "f1076a7f856d",
+  "date": "2026-12-31"
+ },
+ "/foods/salmon/": {
+  "hash": "96217f0cd69b",
+  "date": "2026-12-31"
+ },
+ "/foods/shrimp/": {
+  "hash": "f5ae0fa25d34",
+  "date": "2026-12-31"
+ },
+ "/foods/spinach/": {
+  "hash": "8cd3e8bb4488",
+  "date": "2026-12-31"
+ },
+ "/foods/strawberries/": {
+  "hash": "fee09f47e652",
+  "date": "2026-12-31"
+ },
+ "/foods/sweet-potato/": {
+  "hash": "011cc6152c5c",
+  "date": "2026-12-31"
+ },
+ "/foods/tilapia/": {
+  "hash": "1abbe9e2a763",
+  "date": "2026-12-31"
+ },
+ "/foods/tofu/": {
+  "hash": "f6bc06b6a2f9",
+  "date": "2026-12-31"
+ },
+ "/foods/tomato/": {
+  "hash": "93d7e70cfcdd",
+  "date": "2026-12-31"
+ },
+ "/foods/turkey-breast/": {
+  "hash": "a3d95289eb66",
+  "date": "2026-12-31"
+ },
+ "/foods/watermelon/": {
+  "hash": "0a263c81cbc8",
+  "date": "2026-12-31"
+ },
+ "/foods/white-rice/": {
+  "hash": "f5f7b5da5e1d",
+  "date": "2026-12-31"
+ },
+ "/foods/whole-wheat-pasta/": {
+  "hash": "185b1c25148e",
+  "date": "2026-12-31"
+ },
+ "/foods/zucchini/": {
+  "hash": "f54dd22159db",
+  "date": "2026-12-31"
+ },
+ "/fruits/": {
+  "hash": "f141f7a38479",
+  "date": "2026-12-31"
+ },
+ "/grains/": {
+  "hash": "321fe50247e9",
+  "date": "2026-12-31"
+ },
+ "/": {
+  "hash": "d5d1318c4b6d",
+  "date": "2026-12-31"
+ },
+ "/meat-and-fish/": {
+  "hash": "a3c4843e81f0",
+  "date": "2026-12-31"
+ },
+ "/methodology/": {
+  "hash": "3d3833fb93d4",
+  "date": "2026-12-31"
+ },
+ "/privacy/": {
+  "hash": "4daa9eade198",
+  "date": "2026-12-31"
+ },
+ "/terms/": {
+  "hash": "d6a5734a5e99",
+  "date": "2026-12-31"
+ },
+ "/vegetables/": {
+  "hash": "2c7e4e7de597",
+  "date": "2026-12-31"
+ }
+}
