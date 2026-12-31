@@ -3,6 +3,8 @@ const MIN = 6e4, H = 60 * MIN;
 export const KEEP = 60;
 export const HOUR = 6; // New York, as in the scheduled task: the first publication; the others come one hour apart
 export const LATE = 90 * MIN; // writing, checks and publishing take less than this
+/** The first day of the routine. Before it nothing was expected. */
+export const SINCE = '2027-01-01';
 /** The publications of a day, in the order of their hours (scripts/daily.mjs). */
 export const PLAN = [['food', 'Alimento novo 1'], ['food', 'Alimento novo 2'], ['news', 'Notícia'], ['guide', 'Guia'], ['fix', 'Correção']];
 
@@ -20,7 +22,7 @@ export function today(diario, t) {
   const done = diario.filter((a) => day(Date.parse(a.t)) === day(t)).sort((a, b) => Date.parse(a.t) - Date.parse(b.t)), s = start(t);
   return PLAN.map(([kind, name], i) => {
     const k = done.findIndex((a) => a.kind === kind), article = k < 0 ? null : done.splice(k, 1)[0], begins = s + i * H;
-    return { kind, name, start: begins, article, state: article ? 'published' : t < begins ? 'waiting' : t < begins + LATE ? 'writing' : 'late' };
+    return { kind, name, start: begins, article, state: article ? 'published' : t < begins || day(t) < SINCE ? 'waiting' : t < begins + LATE ? 'writing' : 'late' };
   });
 }
 /** The next hour with a publication still to come; tomorrow when there is none left today. */

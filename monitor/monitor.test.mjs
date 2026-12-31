@@ -17,6 +17,7 @@ test('state of the five publications', () => {
   assert.equal(s('2027-01-05T10:00:00Z'), 'waiting,waiting,waiting,waiting,waiting');
   assert.equal(s('2027-01-05T12:10:00Z', [item('2027-01-05T11:20:00Z')]), 'published,writing,waiting,waiting,waiting');
   assert.equal(s('2027-01-05T16:40:00Z', ['food', 'food', 'guide', 'fix'].map((k) => item('2027-01-05T15:30:00Z', k))), 'published,published,late,published,published');
+  assert.equal(s('2026-12-31T22:00:00Z', [item('2026-12-31T21:27:00Z')]), 'published,waiting,waiting,waiting,waiting');
   assert.equal(nextRun(T('2027-01-05T15:10:00Z')), T('2027-01-06T11:00:00Z'));
 });
 test('a check records errors', async () => { const kv = memory(); assert.ok((await run({ kv, site: 'https://x.test', fetcher: site({ down: true }) })).log.errors.length >= 3); assert.equal((await run({ kv, site: 'https://x.test', fetcher: site() })).log.errors.length, 0); assert.equal(kv.state.runs.length, 2); });

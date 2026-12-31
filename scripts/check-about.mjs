@@ -23,6 +23,8 @@ export function check(files, items = all) {
     const low = ` ${text.toLowerCase()} `, named = items.filter((x) => x !== c && (low.includes(x.name.toLowerCase().replace(/s$/, '')) || (/ground-beef/.test(c.id) && /ground-beef/.test(x.id))));
     const known = new Set(); for (const x of [c, ...named]) for (const [k, v] of Object.entries(x.n)) { if (v == null) continue; known.add(v); known.add(+v.toFixed(2)); known.add(+v.toFixed(1)); known.add(Math.round(v)); }
     for (const [k, v] of Object.entries(c.n)) if (v != null && DV[k]) known.add(Math.round((v / DV[k]) * 100));
+    // Its own portions: their weight, what they hold and the share of the Daily Value.
+    for (const { g } of [c.serving, ...c.portions]) { known.add(g); known.add(Math.round(g)); for (const [k, v] of Object.entries(c.n)) { if (v == null) continue; const x = v * g / 100; known.add(+x.toFixed(2)); known.add(+(x + 1e-9).toFixed(1)); known.add(Math.round(x + 1e-9)); if (DV[k]) known.add(Math.round((x / DV[k]) * 100)); } }
     // What is no nutrient of a record: 100 g itself, a Daily Value, the names of ground beef, dates.
     const plainText = text.replace(/\b100 g\b|\bB\d+\b/g, '').replace(/([\d,.]+) (?:m?c?g )?Daily Value/g, (m, v) => (Object.values(DV).includes(+v.replace(',', '')) ? '' : m)).replace(/Daily Value of ([\d,.]*\d)/g, (m, v) => (Object.values(DV).includes(+v.replace(',', '')) ? '' : m)).replace(/\b(80|90)% lean|\b80\/20|\b90\/10|The 80 and the 20|10% (fat|of the calories)/g, '');
     for (const v of new Set(nums(plainText))) if (!known.has(v) && !(Number.isInteger(v) && v <= 10) && !(head.said ?? []).includes(v)) say(`${v} is in no record it names`);
