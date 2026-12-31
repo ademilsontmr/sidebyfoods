@@ -22,12 +22,14 @@ p{margin:0 0 1rem;max-width:68ch}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4rem}
 .brand{display:flex;align-items:center;gap:.6rem;font:750 1.3rem var(--head);letter-spacing:-.03em;color:var(--navy);text-decoration:none}.brand b{color:var(--blue);font-weight:inherit}.brand svg{width:2.6rem;height:2.3rem}
 .main-nav{display:none}
-.main-nav a{font:600 .97rem var(--head);color:var(--navy);text-decoration:none;padding:.7rem .85rem;border-radius:9px}.main-nav a:hover,.main-nav a[aria-current]{background:var(--soft);color:var(--blue-d)}
+.main-nav a{font:600 .97rem var(--head);color:var(--navy);text-decoration:none;padding:.7rem .65rem;border-radius:9px}.main-nav a:hover,.main-nav a[aria-current]{background:var(--soft);color:var(--blue-d)}
 .menu summary{list-style:none;cursor:pointer;font:600 1rem var(--head);color:var(--navy);border:1px solid var(--line);border-radius:10px;min-height:2.75rem;padding:0 1rem;display:flex;align-items:center}.menu summary::-webkit-details-marker{display:none}
 .menu[open] summary{background:var(--soft)}
 .menu nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--lift);padding:.5rem 1rem 1rem;max-height:calc(100dvh - 9rem);overflow:auto}
 .menu nav a{display:flex;align-items:center;gap:.9rem;min-height:3.25rem;color:var(--navy);text-decoration:none;font-weight:600;border-bottom:1px solid var(--line)}.menu nav a:last-child{border:0}.menu nav svg{width:1.6rem;color:var(--blue)}
-@media(min-width:64rem){.main-nav{display:flex}.menu{display:none}}
+/* Eleven links with News: closer together on small laptops, and the Menu button below that. */
+@media(min-width:70rem){.main-nav{display:flex}.menu{display:none}}
+@media(min-width:70rem) and (max-width:79.99rem){.main-nav a{padding-inline:.4rem}}
 /* phone tab bar */
 .tabs{position:fixed;inset:auto 0 0;z-index:30;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom)}
 .tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;min-height:3.75rem;font-size:.75rem;font-weight:600;color:var(--text);text-decoration:none}.tabs svg{width:1.6rem;height:1.6rem}.tabs a[aria-current]{color:var(--blue);box-shadow:inset 0 3px var(--blue)}
