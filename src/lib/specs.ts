@@ -81,6 +81,8 @@ export const esc = (s: string) => s.replace(/[&<>"]/g, (m) => ({ '&': '&amp;', '
 export const imageUrl = (c: Pick<Food, 'photo'>) => `https://sidebyfoods.com${c.photo}`;
 /** The drawing of a food over its own pale color. */
 export const photoHtml = (c: Pick<Food, 'id' | 'photo' | 'name'>, eager = false) => `<span class="ph art" style="--tint:${TINTS[c.id]}"><img src="${c.photo}" alt="${esc(name(c))}" width="600" height="400" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></span>`;
+/** A number and its unit stay on the same line. */
+export const tight = (s: string) => s.replace(/(\d) (calories|mcg|mg|oz|ml|g)(?![a-z])/g, '$1\u00a0$2');
 /** The names bar that stays in view above a long table. */
 export const namesHtml = (foods: Food[]) => `<div class="row"><div class="cols c${foods.length}"><span></span>${foods.map((c) => `<span>${photoHtml(c)}<b>${esc(name(c))}</b></span>`).join('')}</div></div>`;
 
