@@ -1,6 +1,6 @@
 {
  "/about/": {
-  "hash": "11f7f016a342",
+  "hash": "c14ba62211da",
   "date": "2027-01-01"
  },
  "/advertising-disclosure/": {
@@ -80,11 +80,15 @@
   "date": "2026-12-31"
  },
  "/compare/ground-beef-vs-lean-ground-beef/": {
-  "hash": "e6958819118b",
-  "date": "2026-12-31"
+  "hash": "eb6f76c60efd",
+  "date": "2027-01-01"
+ },
+ "/compare/ground-turkey-vs-ground-beef/": {
+  "hash": "afc3ab2fa330",
+  "date": "2027-01-01"
  },
  "/compare/": {
-  "hash": "ae232af9669d",
+  "hash": "f018d571befd",
   "date": "2027-01-01"
  },
  "/compare/kiwi-vs-orange/": {
@@ -204,8 +208,8 @@
   "date": "2026-12-31"
  },
  "/foods/bacon/": {
-  "hash": "ae37188af932",
-  "date": "2026-12-31"
+  "hash": "2107b13d5f3c",
+  "date": "2027-01-01"
  },
  "/foods/banana/": {
   "hash": "9150c8942a66",
@@ -248,12 +252,12 @@
   "date": "2026-12-31"
  },
  "/foods/chicken-breast/": {
-  "hash": "21a4c323b86e",
-  "date": "2026-12-31"
+  "hash": "7008ab7962d2",
+  "date": "2027-01-01"
  },
  "/foods/chicken-thigh/": {
-  "hash": "691b4456dde6",
-  "date": "2026-12-31"
+  "hash": "a11ba44ddc46",
+  "date": "2027-01-01"
  },
  "/foods/chickpeas/": {
   "hash": "74940a746512",
@@ -264,8 +268,8 @@
   "date": "2026-12-31"
  },
  "/foods/cod/": {
-  "hash": "158906408932",
-  "date": "2026-12-31"
+  "hash": "600f22d5ba70",
+  "date": "2027-01-01"
  },
  "/foods/corn-tortilla/": {
   "hash": "f36b17b6a442",
@@ -300,15 +304,19 @@
   "date": "2026-12-31"
  },
  "/foods/ground-beef/": {
-  "hash": "a9b5006b72af",
-  "date": "2026-12-31"
+  "hash": "0536f29d23f3",
+  "date": "2027-01-01"
+ },
+ "/foods/ground-turkey/": {
+  "hash": "3e6caf7502ca",
+  "date": "2027-01-01"
  },
  "/foods/iceberg-lettuce/": {
   "hash": "8100f9fed468",
   "date": "2026-12-31"
  },
  "/foods/": {
-  "hash": "4e86d407e298",
+  "hash": "f5ba6ef95aa6",
   "date": "2027-01-01"
  },
  "/foods/kale/": {
@@ -320,8 +328,8 @@
   "date": "2026-12-31"
  },
  "/foods/lean-ground-beef/": {
-  "hash": "28608bb5d46b",
-  "date": "2026-12-31"
+  "hash": "ae750f70e27d",
+  "date": "2027-01-01"
  },
  "/foods/lentils/": {
   "hash": "0c4f96278a5c",
@@ -408,12 +416,12 @@
   "date": "2026-12-31"
  },
  "/foods/salmon/": {
-  "hash": "ee50647d3548",
-  "date": "2026-12-31"
+  "hash": "e27f58312a6a",
+  "date": "2027-01-01"
  },
  "/foods/shrimp/": {
-  "hash": "9a711cde7e04",
-  "date": "2026-12-31"
+  "hash": "4016b1723a98",
+  "date": "2027-01-01"
  },
  "/foods/skim-milk/": {
   "hash": "2ad3a2e971de",
@@ -432,8 +440,8 @@
   "date": "2026-12-31"
  },
  "/foods/tilapia/": {
-  "hash": "5e5501a61dad",
-  "date": "2026-12-31"
+  "hash": "1009618c05e3",
+  "date": "2027-01-01"
  },
  "/foods/tofu/": {
   "hash": "24381502105b",
@@ -444,12 +452,12 @@
   "date": "2026-12-31"
  },
  "/foods/tuna/": {
-  "hash": "1c6dd10886cd",
-  "date": "2026-12-31"
+  "hash": "5dac8d63d853",
+  "date": "2027-01-01"
  },
  "/foods/turkey-breast/": {
-  "hash": "73143337686f",
-  "date": "2026-12-31"
+  "hash": "138430c8f869",
+  "date": "2027-01-01"
  },
  "/foods/walnuts/": {
   "hash": "e9748c000a97",
@@ -524,12 +532,12 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "a02b28acf069",
+  "hash": "e40bfe252bb6",
   "date": "2027-01-01"
  },
  "/meat-and-fish/": {
-  "hash": "c3586b61786e",
-  "date": "2026-12-31"
+  "hash": "5433241c6840",
+  "date": "2027-01-01"
  },
  "/methodology/": {
   "hash": "3b9388cfe491",

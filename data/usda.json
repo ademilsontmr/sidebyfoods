@@ -1700,6 +1700,45 @@
    172
   ]
  },
+ "171506": {
+  "description": "Turkey, Ground, cooked",
+  "n": {
+   "kcal": 203,
+   "water": 62.07,
+   "protein": 27.37,
+   "carbs": 0,
+   "fiber": 0,
+   "sugar": 0,
+   "fat": 10.4,
+   "sat": 2.669,
+   "mono": 3.458,
+   "poly": 2.917,
+   "chol": 93,
+   "sodium": 78,
+   "potassium": 294,
+   "calcium": 28,
+   "iron": 1.52,
+   "magnesium": 30,
+   "phosphorus": 254,
+   "zinc": 3.11,
+   "vitA": 24,
+   "vitC": 0,
+   "vitD": 0.2,
+   "vitE": 0.11,
+   "vitK": 0,
+   "b1": 0.077,
+   "b2": 0.211,
+   "b3": 8.724,
+   "b6": 0.633,
+   "folate": 7,
+   "b12": 1.34
+  },
+  "portions": [
+   28.333333333333332,
+   82,
+   330
+  ]
+ },
  "171688": {
   "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
   "n": {

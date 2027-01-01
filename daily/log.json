@@ -149,5 +149,26 @@
    "https://fdc.nal.usda.gov/food-details/173797/nutrients",
    "https://fdc.nal.usda.gov/food-details/175200/nutrients"
   ]
+ },
+ {
+  "t": "2027-01-01T12:12:35.376Z",
+  "date": "2027-01-01",
+  "kind": "food",
+  "path": "/foods/ground-turkey/",
+  "title": "Ground turkey",
+  "new": true,
+  "changed": true,
+  "facts": 37,
+  "what": [
+   "Comparado com 80% lean ground beef"
+  ],
+  "sources": [
+   "https://www.cdc.gov/food-safety/prevention/index.html",
+   "https://www.govinfo.gov/content/pkg/CFR-2025-title9-vol2/pdf/CFR-2025-title9-vol2-sec381-117.pdf",
+   "https://fdc.nal.usda.gov/food-details/171506/nutrients",
+   "https://fdc.nal.usda.gov/food-details/174492/nutrients",
+   "https://fdc.nal.usda.gov/food-details/174495/nutrients",
+   "https://fdc.nal.usda.gov/food-details/172849/nutrients"
+  ]
  }
 ]
