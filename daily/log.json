@@ -128,5 +128,26 @@
    "https://extension.psu.edu/fruit-harvest-determining-apple-fruit-maturity-and-optimal-harvest-date",
    "https://fdc.nal.usda.gov/food-details/171688/nutrients"
   ]
+ },
+ {
+  "t": "2027-01-01T11:11:25.768Z",
+  "date": "2027-01-01",
+  "kind": "food",
+  "path": "/foods/pinto-beans/",
+  "title": "Pinto beans",
+  "new": true,
+  "changed": true,
+  "facts": 35,
+  "what": [
+   "Comparado com Black beans"
+  ],
+  "sources": [
+   "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+   "https://medlineplus.gov/ency/article/002408.htm",
+   "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+   "https://fdc.nal.usda.gov/food-details/174286/nutrients",
+   "https://fdc.nal.usda.gov/food-details/173797/nutrients",
+   "https://fdc.nal.usda.gov/food-details/175200/nutrients"
+  ]
  }
 ]
