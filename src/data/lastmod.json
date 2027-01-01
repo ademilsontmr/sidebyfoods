@@ -532,7 +532,7 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "e40bfe252bb6",
+  "hash": "c5e05c12e254",
   "date": "2027-01-01"
  },
  "/meat-and-fish/": {
@@ -548,8 +548,12 @@
   "date": "2026-12-31"
  },
  "/news/": {
-  "hash": "c2cba9e22828",
-  "date": "2026-12-31"
+  "hash": "72649e487d66",
+  "date": "2027-01-01"
+ },
+ "/news/point-reyes-brie-quinta-listeria-recall/": {
+  "hash": "3f0eaa42bdf2",
+  "date": "2027-01-01"
  },
  "/privacy/": {
   "hash": "4daa9eade198",
