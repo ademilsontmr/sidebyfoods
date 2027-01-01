@@ -188,5 +188,41 @@
    "https://www.cdc.gov/food-safety/communication-resources/clean-refrigerator-steps.html",
    "https://fdc.nal.usda.gov/food-details/172177/nutrients"
   ]
+ },
+ {
+  "t": "2027-01-01T14:12:55.822Z",
+  "date": "2027-01-01",
+  "kind": "guide",
+  "path": "/guides/added-sugars-vs-natural-sugar-in-fruit/",
+  "title": "Added Sugars vs. Sugar in Fruit: What's the Difference?",
+  "new": true,
+  "changed": true,
+  "facts": 49,
+  "what": [],
+  "sources": [
+   "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec101-9.pdf",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec101-60.pdf",
+   "https://www.cdc.gov/nutrition/php/data-research/added-sugars.html",
+   "https://medlineplus.gov/ency/article/002469.htm",
+   "https://fdc.nal.usda.gov/food-details/171688/nutrients",
+   "https://fdc.nal.usda.gov/food-details/173944/nutrients",
+   "https://fdc.nal.usda.gov/food-details/169097/nutrients",
+   "https://fdc.nal.usda.gov/food-details/174683/nutrients",
+   "https://fdc.nal.usda.gov/food-details/169910/nutrients",
+   "https://fdc.nal.usda.gov/food-details/167765/nutrients",
+   "https://fdc.nal.usda.gov/food-details/167762/nutrients",
+   "https://fdc.nal.usda.gov/food-details/171265/nutrients",
+   "https://fdc.nal.usda.gov/food-details/171284/nutrients",
+   "https://fdc.nal.usda.gov/food-details/168165/nutrients",
+   "https://fdc.nal.usda.gov/food-details/169098/nutrients",
+   "https://fdc.nal.usda.gov/food-details/167772/nutrients",
+   "https://fdc.nal.usda.gov/food-details/171696/nutrients",
+   "https://fdc.nal.usda.gov/food-details/169930/nutrients",
+   "https://fdc.nal.usda.gov/food-details/169112/nutrients",
+   "https://fdc.nal.usda.gov/food-details/169640/nutrients",
+   "https://fdc.nal.usda.gov/food-details/169661/nutrients",
+   "https://fdc.nal.usda.gov/food-details/169655/nutrients"
+  ]
  }
 ]

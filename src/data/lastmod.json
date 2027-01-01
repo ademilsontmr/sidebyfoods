@@ -184,8 +184,8 @@
   "date": "2026-12-31"
  },
  "/dairy-and-eggs/": {
-  "hash": "abf033c700a2",
-  "date": "2026-12-31"
+  "hash": "be071ff3c352",
+  "date": "2027-01-01"
  },
  "/disclaimer/": {
   "hash": "a9048dc3d810",
@@ -492,12 +492,16 @@
   "date": "2026-12-31"
  },
  "/fruits/": {
-  "hash": "dafe12159bc3",
-  "date": "2026-12-31"
+  "hash": "90897374b81a",
+  "date": "2027-01-01"
  },
  "/grains/": {
   "hash": "ec7f4f9c7709",
   "date": "2026-12-31"
+ },
+ "/guides/added-sugars-vs-natural-sugar-in-fruit/": {
+  "hash": "d55a241c00b7",
+  "date": "2027-01-01"
  },
  "/guides/does-rinsing-canned-beans-remove-sodium/": {
   "hash": "96d155e76c64",
@@ -516,8 +520,8 @@
   "date": "2026-12-31"
  },
  "/guides/": {
-  "hash": "f48644a33c87",
-  "date": "2026-12-31"
+  "hash": "10df4d8b65d6",
+  "date": "2027-01-01"
  },
  "/guides/raw-or-cooked-weight-calories/": {
   "hash": "399a8f1bc051",
@@ -532,7 +536,7 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "c5e05c12e254",
+  "hash": "a4b0e7d242dc",
   "date": "2027-01-01"
  },
  "/meat-and-fish/": {
