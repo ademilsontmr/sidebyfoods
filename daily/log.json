@@ -224,5 +224,26 @@
    "https://fdc.nal.usda.gov/food-details/169661/nutrients",
    "https://fdc.nal.usda.gov/food-details/169655/nutrients"
   ]
+ },
+ {
+  "t": "2027-01-01T15:12:03.769Z",
+  "date": "2027-01-01",
+  "kind": "fix",
+  "path": "/foods/banana/",
+  "title": "Banana",
+  "new": false,
+  "changed": true,
+  "facts": 32,
+  "what": [
+   "Tirei \"a banana verde é quase só amido\": a revisão citada fala em 15% a 35% do peso fresco durante o crescimento",
+   "Tirei que os 12,2 g de açúcar são de fruta madura (o registro do USDA não diz o estágio) e que o carboidrato quase não muda ao amadurecer (sem fonte)",
+   "Vitamina B6: troquei o ranking \"nenhuma fruta do site tem mais\" pelos números do abacate e da manga",
+   "Comparação com o abacate: a fibra é mais que o dobro, e não \"várias vezes\"; tirei a explicação sem fonte sobre a textura e sobre a porção usual"
+  ],
+  "sources": [
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.00391/full",
+   "https://medlineplus.gov/ency/article/002413.htm",
+   "https://fdc.nal.usda.gov/food-details/173944/nutrients"
+  ]
  }
 ]
