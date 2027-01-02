@@ -304,5 +304,38 @@
    "https://www.fda.gov/media/195793/download",
    "https://www.fda.gov/food/environmental-contaminants-food/cadmium-food-and-foodwares"
   ]
+ },
+ {
+  "t": "2027-01-02T14:13:17.906Z",
+  "date": "2027-01-02",
+  "kind": "guide",
+  "path": "/guides/what-low-sodium-reduced-fat-light-mean/",
+  "title": "Low Sodium, Reduced Fat, Light: What They Mean",
+  "new": true,
+  "changed": true,
+  "facts": 51,
+  "what": [],
+  "sources": [
+   "https://www.fda.gov/food/nutrition-education-resources-materials/sodium-your-diet",
+   "https://www.fda.gov/food/food-labeling-nutrition/label-claims-conventional-foods-and-dietary-supplements",
+   "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec101-61.pdf",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec101-62.pdf",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec101-60.pdf",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec101-56.pdf",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec101-13.pdf",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec101-12.pdf",
+   "https://fdc.nal.usda.gov/food-details/171265/nutrients",
+   "https://fdc.nal.usda.gov/food-details/171267/nutrients",
+   "https://fdc.nal.usda.gov/food-details/170872/nutrients",
+   "https://fdc.nal.usda.gov/food-details/171269/nutrients",
+   "https://fdc.nal.usda.gov/food-details/174266/nutrients",
+   "https://fdc.nal.usda.gov/food-details/172458/nutrients",
+   "https://fdc.nal.usda.gov/food-details/173410/nutrients",
+   "https://fdc.nal.usda.gov/food-details/173430/nutrients",
+   "https://fdc.nal.usda.gov/food-details/173414/nutrients",
+   "https://fdc.nal.usda.gov/food-details/171292/nutrients",
+   "https://fdc.nal.usda.gov/food-details/170379/nutrients"
+  ]
  }
 ]
