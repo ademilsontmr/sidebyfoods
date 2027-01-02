@@ -1,7 +1,7 @@
 {
  "/about/": {
-  "hash": "c14ba62211da",
-  "date": "2027-01-01"
+  "hash": "a60e27088028",
+  "date": "2027-01-02"
  },
  "/advertising-disclosure/": {
   "hash": "a12587f3ca7c",
@@ -51,6 +51,10 @@
   "hash": "912b7a3a87b0",
   "date": "2026-12-31"
  },
+ "/compare/cantaloupe-vs-watermelon/": {
+  "hash": "d351c4ece1cf",
+  "date": "2027-01-02"
+ },
  "/compare/cheddar-cheese-vs-mozzarella-cheese/": {
   "hash": "28d1be37104b",
   "date": "2026-12-31"
@@ -88,8 +92,8 @@
   "date": "2027-01-01"
  },
  "/compare/": {
-  "hash": "f018d571befd",
-  "date": "2027-01-01"
+  "hash": "e1cfd76c3a4c",
+  "date": "2027-01-02"
  },
  "/compare/kiwi-vs-orange/": {
   "hash": "813eb24984d5",
@@ -200,28 +204,28 @@
   "date": "2027-01-01"
  },
  "/foods/apple/": {
-  "hash": "e5bb444d0d6f",
-  "date": "2026-12-31"
+  "hash": "815cda6bed56",
+  "date": "2027-01-02"
  },
  "/foods/avocado/": {
-  "hash": "1abdcdc40651",
-  "date": "2026-12-31"
+  "hash": "6dca8407414d",
+  "date": "2027-01-02"
  },
  "/foods/bacon/": {
   "hash": "2107b13d5f3c",
   "date": "2027-01-01"
  },
  "/foods/banana/": {
-  "hash": "acc003619b32",
-  "date": "2027-01-01"
+  "hash": "14f3e3f760d4",
+  "date": "2027-01-02"
  },
  "/foods/black-beans/": {
   "hash": "e622adfe0430",
   "date": "2027-01-01"
  },
  "/foods/blueberries/": {
-  "hash": "33abcc5fc736",
-  "date": "2026-12-31"
+  "hash": "89ffc85769fb",
+  "date": "2027-01-02"
  },
  "/foods/broccoli/": {
   "hash": "11f47344818a",
@@ -234,6 +238,10 @@
  "/foods/butter/": {
   "hash": "e8a1656176fa",
   "date": "2026-12-31"
+ },
+ "/foods/cantaloupe/": {
+  "hash": "654780eb1761",
+  "date": "2027-01-02"
  },
  "/foods/carrot/": {
   "hash": "c0d5f346c64d",
@@ -292,8 +300,8 @@
   "date": "2026-12-31"
  },
  "/foods/grapes/": {
-  "hash": "982a5cb5222c",
-  "date": "2026-12-31"
+  "hash": "784042886383",
+  "date": "2027-01-02"
  },
  "/foods/greek-yogurt/": {
   "hash": "9b58d1be7f1a",
@@ -316,16 +324,16 @@
   "date": "2026-12-31"
  },
  "/foods/": {
-  "hash": "f5ba6ef95aa6",
-  "date": "2027-01-01"
+  "hash": "709cac5c9745",
+  "date": "2027-01-02"
  },
  "/foods/kale/": {
   "hash": "e419d84cf88a",
   "date": "2026-12-31"
  },
  "/foods/kiwi/": {
-  "hash": "39694564271f",
-  "date": "2026-12-31"
+  "hash": "fa90eb4c924f",
+  "date": "2027-01-02"
  },
  "/foods/lean-ground-beef/": {
   "hash": "ae750f70e27d",
@@ -336,8 +344,8 @@
   "date": "2027-01-01"
  },
  "/foods/mango/": {
-  "hash": "14e9bcd5da36",
-  "date": "2026-12-31"
+  "hash": "7938b48a4f5a",
+  "date": "2027-01-02"
  },
  "/foods/margarine/": {
   "hash": "115887f4d825",
@@ -360,16 +368,16 @@
   "date": "2026-12-31"
  },
  "/foods/orange/": {
-  "hash": "5375a7f72280",
-  "date": "2026-12-31"
+  "hash": "1d3dd53c7504",
+  "date": "2027-01-02"
  },
  "/foods/pasta/": {
   "hash": "f7d99bf38527",
   "date": "2026-12-31"
  },
  "/foods/peach/": {
-  "hash": "9c4b0a8a7ba3",
-  "date": "2026-12-31"
+  "hash": "4027802fe39a",
+  "date": "2027-01-02"
  },
  "/foods/peanut-butter/": {
   "hash": "a4279361acad",
@@ -380,12 +388,12 @@
   "date": "2027-01-01"
  },
  "/foods/pear/": {
-  "hash": "507403967f96",
-  "date": "2026-12-31"
+  "hash": "803ee5bebcac",
+  "date": "2027-01-02"
  },
  "/foods/pineapple/": {
-  "hash": "c8079a9a0373",
-  "date": "2026-12-31"
+  "hash": "f29cfc42ff81",
+  "date": "2027-01-02"
  },
  "/foods/pinto-beans/": {
   "hash": "426e87bfd78a",
@@ -404,8 +412,8 @@
   "date": "2026-12-31"
  },
  "/foods/raspberries/": {
-  "hash": "f53212001775",
-  "date": "2026-12-31"
+  "hash": "18b7e565d856",
+  "date": "2027-01-02"
  },
  "/foods/red-bell-pepper/": {
   "hash": "efa60e67a126",
@@ -432,8 +440,8 @@
   "date": "2026-12-31"
  },
  "/foods/strawberries/": {
-  "hash": "46b4daa0d640",
-  "date": "2026-12-31"
+  "hash": "055d113d22cd",
+  "date": "2027-01-02"
  },
  "/foods/sweet-potato/": {
   "hash": "3df09847c31c",
@@ -464,8 +472,8 @@
   "date": "2027-01-01"
  },
  "/foods/watermelon/": {
-  "hash": "8f97900a5652",
-  "date": "2026-12-31"
+  "hash": "d939dac03e8c",
+  "date": "2027-01-02"
  },
  "/foods/white-bread/": {
   "hash": "4c57b416769b",
@@ -492,8 +500,8 @@
   "date": "2026-12-31"
  },
  "/fruits/": {
-  "hash": "90897374b81a",
-  "date": "2027-01-01"
+  "hash": "4bb27e96469e",
+  "date": "2027-01-02"
  },
  "/grains/": {
   "hash": "ec7f4f9c7709",
@@ -536,8 +544,8 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "a4b0e7d242dc",
-  "date": "2027-01-01"
+  "hash": "0b1b8db6d7aa",
+  "date": "2027-01-02"
  },
  "/meat-and-fish/": {
   "hash": "5433241c6840",

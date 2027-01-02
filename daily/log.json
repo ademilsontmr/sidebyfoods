@@ -245,5 +245,24 @@
    "https://medlineplus.gov/ency/article/002413.htm",
    "https://fdc.nal.usda.gov/food-details/173944/nutrients"
   ]
+ },
+ {
+  "t": "2027-01-02T11:11:56.293Z",
+  "date": "2027-01-02",
+  "kind": "food",
+  "path": "/foods/cantaloupe/",
+  "title": "Cantaloupe",
+  "new": true,
+  "changed": true,
+  "facts": 37,
+  "what": [
+   "Comparado com Watermelon"
+  ],
+  "sources": [
+   "https://medlineplus.gov/ency/article/002400.htm",
+   "https://medlineplus.gov/ency/article/002413.htm",
+   "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+   "https://fdc.nal.usda.gov/food-details/169092/nutrients"
+  ]
  }
 ]

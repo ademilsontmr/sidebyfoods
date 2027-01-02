@@ -475,6 +475,53 @@
    185
   ]
  },
+ "169092": {
+  "description": "Melons, cantaloupe, raw",
+  "n": {
+   "kcal": 34,
+   "water": 90.15,
+   "protein": 0.84,
+   "carbs": 8.16,
+   "fiber": 0.9,
+   "sugar": 7.86,
+   "fat": 0.19,
+   "sat": 0.051,
+   "mono": 0.003,
+   "poly": 0.081,
+   "chol": 0,
+   "sodium": 16,
+   "potassium": 267,
+   "calcium": 9,
+   "iron": 0.21,
+   "magnesium": 12,
+   "phosphorus": 15,
+   "zinc": 0.18,
+   "vitA": 169,
+   "vitC": 36.7,
+   "vitD": 0,
+   "vitE": 0.05,
+   "vitK": 2.5,
+   "b1": 0.041,
+   "b2": 0.019,
+   "b3": 0.734,
+   "b6": 0.072,
+   "folate": 21,
+   "b12": 0
+  },
+  "portions": [
+   177,
+   160,
+   156,
+   814,
+   102,
+   552,
+   69,
+   441,
+   55,
+   13.8,
+   134
+  ]
+ },
  "169097": {
   "description": "Oranges, raw, all commercial varieties",
   "n": {
