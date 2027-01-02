@@ -12,4 +12,5 @@ export const TINTS: Record<string, string> = {
   'pinto-beans': mint,
   'ground-turkey': mint,
   'cantaloupe': blue,
+  'asparagus': sand,
 };

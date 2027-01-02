@@ -3929,5 +3929,58 @@
   "words": "melon",
   "notes": [],
   "photo": "/food/cantaloupe.svg"
+ },
+ {
+  "id": "asparagus",
+  "name": "Asparagus",
+  "many": false,
+  "group": "Vegetables",
+  "state": "Raw",
+  "serving": {
+   "label": "one cup",
+   "g": 134
+  },
+  "portions": [
+   {
+    "label": "one medium spear",
+    "g": 16
+   }
+  ],
+  "fdc": 168389,
+  "usda": "Asparagus, raw",
+  "n": {
+   "kcal": 20,
+   "water": 93.22,
+   "protein": 2.2,
+   "carbs": 3.88,
+   "fiber": 2.1,
+   "sugar": 1.88,
+   "fat": 0.12,
+   "sat": 0.04,
+   "mono": 0,
+   "poly": 0.05,
+   "chol": 0,
+   "sodium": 2,
+   "potassium": 202,
+   "calcium": 24,
+   "iron": 2.14,
+   "magnesium": 14,
+   "phosphorus": 52,
+   "zinc": 0.54,
+   "vitA": 38,
+   "vitC": 5.6,
+   "vitD": 0,
+   "vitE": 1.13,
+   "vitK": 41.6,
+   "b1": 0.143,
+   "b2": 0.141,
+   "b3": 0.978,
+   "b6": 0.091,
+   "folate": 52,
+   "b12": 0
+  },
+  "words": "spears",
+  "notes": [],
+  "photo": "/food/asparagus.svg"
  }
 ]
