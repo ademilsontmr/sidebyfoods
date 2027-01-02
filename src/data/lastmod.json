@@ -552,7 +552,7 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "483392414143",
+  "hash": "15d7b0df02d0",
   "date": "2027-01-02"
  },
  "/meat-and-fish/": {
@@ -563,13 +563,17 @@
   "hash": "3b9388cfe491",
   "date": "2026-12-31"
  },
+ "/news/fda-cadmium-baby-food-comment-deadline-extended/": {
+  "hash": "a29885c27cff",
+  "date": "2027-01-02"
+ },
  "/news/fda-revokes-12-dairy-standards-low-sodium-cheddar/": {
   "hash": "aab3dad89987",
   "date": "2026-12-31"
  },
  "/news/": {
-  "hash": "72649e487d66",
-  "date": "2027-01-01"
+  "hash": "66b15f43cbfd",
+  "date": "2027-01-02"
  },
  "/news/point-reyes-brie-quinta-listeria-recall/": {
   "hash": "3f0eaa42bdf2",

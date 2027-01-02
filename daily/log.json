@@ -287,5 +287,22 @@
    "https://fdc.nal.usda.gov/food-details/169207/nutrients",
    "https://fdc.nal.usda.gov/food-details/168389/nutrients"
   ]
+ },
+ {
+  "t": "2027-01-02T13:13:18.590Z",
+  "date": "2027-01-02",
+  "kind": "news",
+  "path": "/news/fda-cadmium-baby-food-comment-deadline-extended/",
+  "title": "FDA Gives More Time on Baby Food Cadmium Limits",
+  "new": true,
+  "changed": true,
+  "facts": 49,
+  "what": [],
+  "sources": [
+   "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26034.pdf",
+   "https://www.fda.gov/food/environmental-contaminants-food/closer-zero-reducing-childhood-exposure-heavy-metals-foods",
+   "https://www.fda.gov/media/195793/download",
+   "https://www.fda.gov/food/environmental-contaminants-food/cadmium-food-and-foodwares"
+  ]
  }
 ]
