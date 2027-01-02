@@ -337,5 +337,33 @@
    "https://fdc.nal.usda.gov/food-details/171292/nutrients",
    "https://fdc.nal.usda.gov/food-details/170379/nutrients"
   ]
+ },
+ {
+  "t": "2027-01-02T15:12:42.738Z",
+  "date": "2027-01-02",
+  "kind": "fix",
+  "path": "/news/fda-revokes-12-dairy-standards-low-sodium-cheddar/",
+  "title": "FDA Drops 12 Dairy Standards, Low Sodium Cheddar Included",
+  "new": false,
+  "changed": true,
+  "facts": 23,
+  "what": [
+   "Corrigi a parte da mussarela: na porção legal de 30 g ela tem 146 mg de sódio e já passa do limite de 140 mg (o texto sugeria que só reprovava no teste de 50 g)",
+   "Informei que o anúncio da FDA cita 16 de fevereiro, e a regra publicada cita 22 de fevereiro",
+   "Troquei a frase que dizia que o sal era quase toda a diferença entre os dois cheddars",
+   "Restringi ao cheddar o resumo sobre o teste de 50 g, que não vale para todo queijo",
+   "Troquei o contexto sobre 52 padrões e o exemplo da geleia por dados do anúncio da FDA"
+  ],
+  "sources": [
+   "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26055.pdf",
+   "https://www.fda.gov/food/hfp-constituent-updates/fda-revokes-12-food-standards-certain-dairy-products",
+   "https://www.fda.gov/food/nutrition-education-resources-materials/sodium-your-diet",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec101-61.pdf",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec101-12.pdf",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec133-113.pdf",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec133-154.pdf",
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec135-130.pdf",
+   "https://fdc.nal.usda.gov/food-details/173440/nutrients"
+  ]
  }
 ]

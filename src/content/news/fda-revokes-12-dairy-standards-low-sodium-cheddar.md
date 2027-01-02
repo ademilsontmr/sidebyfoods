@@ -5,21 +5,25 @@ foods: [cheddar-cheese, mozzarella-cheese, cottage-cheese, whole-milk]
 short:
   - "The FDA is removing 12 legal definitions for dairy foods, effective February 22, 2027."
   - "Regular cheddar keeps its standard. The strict one for low sodium cheddar goes away."
-  - "Low sodium on a cheese label still has a legal limit: 140 mg for each 30 g, and also for each 50 g."
+  - "Low sodium on a cheddar label still has a legal limit: 140 mg for each 30 g, and also for each 50 g."
 sources:
   - { name: "Federal Register: final rule on dairy standards, December 22, 2026", url: "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26055.pdf" }
-  - { name: "FDA: standards of identity for food", url: "https://www.fda.gov/food/food-labeling-nutrition/standards-identity-food" }
+  - { name: "FDA: announcement of the 12 revoked dairy standards", url: "https://www.fda.gov/food/hfp-constituent-updates/fda-revokes-12-food-standards-certain-dairy-products" }
   - { name: "FDA: sodium in your diet", url: "https://www.fda.gov/food/nutrition-education-resources-materials/sodium-your-diet" }
   - { name: "21 CFR 101.61: sodium claims on labels", url: "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec101-61.pdf" }
+  - { name: "21 CFR 101.12: standard serving sizes", url: "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec101-12.pdf" }
   - { name: "21 CFR 133.113: cheddar cheese", url: "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec133-113.pdf" }
   - { name: "21 CFR 133.154: high-moisture jack cheese", url: "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec133-154.pdf" }
   - { name: "21 CFR 135.130: mellorine", url: "https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/pdf/CFR-2026-title21-vol2-sec135-130.pdf" }
   - { name: "USDA FoodData Central: low-sodium cheddar or colby", url: "https://fdc.nal.usda.gov/food-details/173440/nutrients" }
 date: "2026-12-31"
+updated: "2027-01-02"
 ---
 On December 22, 2026, the Food and Drug Administration published a final rule that removes 12 legal definitions for dairy foods. Most cover products you've probably never seen in a store. One has a familiar name, though: low sodium cheddar.
 
-The change takes effect on February 22, 2027. It isn't a recall, and nobody has to throw anything away. What it changes is the rulebook behind a few names.
+The published rule takes effect on February 22, 2027. The FDA's own short announcement says February 16 instead. The two don't match, and the rule in the Federal Register is the official text.
+
+It isn't a recall, and nobody has to throw anything away. What it changes is the rulebook behind a few names.
 
 ## What a food standard does
 
@@ -27,7 +31,7 @@ Some foods have a definition written into federal law, called a standard of iden
 
 [Cheddar](/foods/cheddar-cheese/) is a good example. Its standard caps moisture at 39% of the weight and says that milkfat must be at least half of the solids. That one isn't on the list, so regular cheddar is defined exactly as before.
 
-The FDA says these standards were created so that a food would match what people expect from its name. Its example is jam, which was once sold with little fruit in it.
+The FDA began setting these standards in 1939. The goal was to promote honesty and fair dealing, and to make sure that certain foods were what shoppers expected them to be.
 
 ## The 12 that are going away
 
@@ -71,17 +75,17 @@ The USDA has a record for low-sodium cheddar or colby, and it sits close to the 
 | Cheddar | 1 oz (28.35 g) | 185 mg | 8% |
 | [Cottage cheese](/foods/cottage-cheese/) | 1 cup (225 g) | 709 mg | 31% |
 
-Salt is nearly the whole difference between the two cheddars. In 100 g, the USDA lists 398 calories for the low-sodium cheese and 403 for regular cheddar. Calcium is 703 mg against 710 mg.
+Sodium is where the two cheddars really part. In 100 g, the USDA lists 398 calories for the low-sodium cheese and 403 for regular cheddar. Calcium is 703 mg against 710 mg.
 
 That USDA record isn't a stand-in for every package that says "low sodium". A cheese can carry those words with many times more than 6 mg in an ounce, so the number on its own label is the one to read.
 
 ## The second test hidden in the claim
 
-Look at mozzarella in the table. An ounce has 138 mg, which seems to slip under 140. It still wouldn't qualify, and the reason is a detail in the regulation.
+Look at mozzarella in the table. An ounce has 138 mg, which seems to slip under 140. The rule doesn't count by the ounce, though. It uses a standard serving, 30 g for cheeses like this one, and 30 g of mozzarella has 146 mg. That's already over.
 
-When the standard serving of a food is 30 g or less, the 140 mg limit applies twice: to that serving and to 50 g of the food. Half of 100 g of mozzarella has 243 mg, well over the line.
+There's also a second test. When the standard serving of a food is 30 g or less, the 140 mg limit applies to that serving and to 50 g of the food. Half of 100 g of mozzarella has 243 mg, well over the line.
 
-For cheese, then, the 50 g test is the harder one. A cheese that just passes it has 84 mg in 30 g.
+For cheddar or mozzarella, then, the 50 g test is the harder one. To pass it, a cheese can't have more than 84 mg in 30 g.
 
 Other sodium claims mean different things. The FDA describes them this way:
 
@@ -104,4 +108,4 @@ The first proposal, from July 17, 2025, covered 18 standards. After reading 14 c
 
 The rule isn't completely closed yet. Anyone affected can file an objection or ask for a hearing until January 21, 2027, and a proper objection can put part of it on hold.
 
-It also belongs to a larger cleanup. The FDA says it is revoking, or proposing to revoke, 52 food standards that it considers obsolete. Eleven of them, for canned fruits and vegetables no longer sold in US grocery stores, ended on September 22, 2025.
+It also belongs to a larger review. The FDA has over 250 food standards and says it wants them to be useful and relevant. Several rulemakings to streamline them are under way.
